@@ -1,0 +1,20 @@
+name: com.threadforge.threadlink.soap
+aliases: []
+displayName: Threadlink SOAP
+description: >-
+  An opt-in ScriptableObject architecture on Vaults: Vault Runtime fields as variables, constant-or-field references, event channels with listener components, runtime sets and no-code field bindings, with all runtime state kept in the session.
+repoUrl: 'https://github.com/GeorgeRontoulis/Threadlink'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+  - data-management
+hunter: GeorgeRontoulis
+gitTagPrefix: 'com.threadforge.threadlink.soap/'
+gitTagIgnore: ''
+trackingMode: git
+image: 'https://raw.githubusercontent.com/GeorgeRontoulis/Threadlink/main/Threadforge/Threadlink_Banner.png'
+imageFit: contain
+readme: 'main:Packages/com.threadforge.threadlink.soap/README.md'
+createdAt: 1795892064236
