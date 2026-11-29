@@ -347,3 +347,16 @@ scopes:
 - com.jeomseon.unity.scopes
 - com.jeomseon.unity.pooling
 - com.jeomseon.unity.dispatcher
+
+# Delisted at the request of the MWM package owner
+- com.mwm.audio.ugui
+- com.mwm.audio
+- com.mwm.bundle.audio
+- com.mwm.bundle.motions
+- com.mwm.bundle.persistence
+- com.mwm.bundle.runtime
+- com.mwm.level-progression
+- com.mwm.motion
+- com.mwm.persistence
+- com.mwm.pool
+- com.mwm.tick
