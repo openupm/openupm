@@ -1,0 +1,23 @@
+name: com.openfsr3.unity6.urp
+aliases: []
+displayName: OpenFSR3 for Unity 6 URP (FSR 3.1.3 + Frame Generation)
+description: >-
+  Open-source (MIT) Unity 6 URP RenderGraph integration for AMD FidelityFX Super
+  Resolution 3.1.3 Upscaling and Frame Generation on Direct3D 12, with cross-API
+  Compute Shader fallback.
+repoUrl: 'https://github.com/Sadme69/OpenFSR3-Unity6-URP'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - particles-and-effects
+  - camera
+  - integration
+hunter: Sadme69
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: 'main:README.md'
+createdAt: 1795950957748
