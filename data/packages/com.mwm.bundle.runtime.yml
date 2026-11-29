@@ -1,0 +1,12 @@
+name: com.mwm.bundle.runtime
+displayName: "MWM Runtime Bundle"
+description: "Installs the MWM Runtime packages together."
+repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.bundle.runtime'
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+gitTagPrefix: 'v'
+minVersion: '0.1.1'
+readme: 'main:README.md'
+hunter: MohammadMahdi-Abdolhosseini

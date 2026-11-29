@@ -1,0 +1,12 @@
+name: com.mwm.bundle.motions
+displayName: "MWM Motions Bundle"
+description: "Installs the MWM Motions packages together."
+repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.bundle.motions'
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+gitTagPrefix: 'v'
+minVersion: '0.1.1'
+readme: 'main:README.md'
+hunter: MohammadMahdi-Abdolhosseini

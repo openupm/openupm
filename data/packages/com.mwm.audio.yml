@@ -1,0 +1,12 @@
+name: com.mwm.audio
+displayName: "MWM Audio"
+description: "Game-owned audio playback, music transitions, and persistent channel settings."
+repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.audio'
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+gitTagPrefix: 'v'
+minVersion: '0.1.0'
+readme: 'main:README.md'
+hunter: MohammadMahdi-Abdolhosseini

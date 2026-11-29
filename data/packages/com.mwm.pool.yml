@@ -1,0 +1,12 @@
+name: com.mwm.pool
+displayName: "MWM Prefab Pool"
+description: "Rent and reuse Unity prefabs with explicit scene or game ownership."
+repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.pool'
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+gitTagPrefix: 'v'
+minVersion: '0.1.1'
+readme: 'main:README.md'
+hunter: MohammadMahdi-Abdolhosseini
