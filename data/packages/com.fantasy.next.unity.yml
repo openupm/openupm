@@ -1,15 +1,22 @@
 name: com.fantasy.next.unity
+aliases: []
 displayName: Fantasy.Next.Unity
-description: >-
-  Unity client for the Fantasy Next framework: TCP sessions, RPC calls,
-  server push messages and roaming.
+description: FUnity client for the Fantasy Next framework: TCP sessions, RPC calls, server push messages and roaming, with protocols and message handlers registered by a source generator. Network callbacks, message handlers and timers all run on the Unity main thread, so handlers can use Unity objects directly.\n\nTo run the source generator on your own assemblies, add FANTASY to Scripting Define Symbols, or put a csc.rsp containing -define:FANTASY next to your assembly definition.
 repoUrl: https://github.com/qq362946/Fantasy-Next.Unity
-licenseSpdxId: MIT
-licenseName: MIT License
-topics:
-  - network
-gitTagPrefix: ''
-minVersion: '1.0.0'
 trackingMode: git
-readme: 'main:README.md'
+parentRepoUrl: null
+licenseName: MIT License
+licenseSpdxId: MIT
+image: ''
+topics:
+  - code-generation
+  - frameworks
+  - network
+  - services
+  - sprite-management
 hunter: qq362946
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1795935688000
