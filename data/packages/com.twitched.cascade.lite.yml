@@ -1,0 +1,19 @@
+name: com.twitched.cascade.lite
+aliases: []
+displayName: Cascade Lite
+description: >-
+  Tween and animation library for Unity UI Toolkit: animate any VisualElement from C# (fade, move, scale, rotate, color, size), with sequences, timelines, easing, Shake and Punch, and async/await. No dependencies.
+repoUrl: 'https://github.com/twitchedd/cascade-lite'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - animation
+  - gui
+hunter: Ordadon
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+trackingMode: git
+readme: 'main:README.md'
+createdAt: 1795956219681
