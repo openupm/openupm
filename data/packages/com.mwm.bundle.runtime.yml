@@ -1,4 +1,5 @@
 name: com.mwm.bundle.runtime
+aliases: []
 displayName: "MWM Runtime Bundle"
 description: "Installs the MWM Runtime packages together."
 repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.bundle.runtime'
@@ -10,3 +11,5 @@ gitTagPrefix: 'v'
 minVersion: '0.1.1'
 readme: 'main:README.md'
 hunter: MohammadMahdi-Abdolhosseini
+trackingMode: git
+createdAt: 1795974770000

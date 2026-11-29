@@ -1,4 +1,5 @@
 name: com.mwm.bundle.persistence
+aliases: []
 displayName: "MWM Persistence Bundle"
 description: "Installs the MWM Persistence packages together."
 repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.bundle.persistence'
@@ -10,3 +11,5 @@ gitTagPrefix: 'v'
 minVersion: '0.1.1'
 readme: 'main:README.md'
 hunter: MohammadMahdi-Abdolhosseini
+trackingMode: git
+createdAt: 1795974770000

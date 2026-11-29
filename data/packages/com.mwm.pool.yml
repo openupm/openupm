@@ -1,4 +1,5 @@
 name: com.mwm.pool
+aliases: []
 displayName: "MWM Prefab Pool"
 description: "Rent and reuse Unity prefabs with explicit scene or game ownership."
 repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.pool'
@@ -10,3 +11,5 @@ gitTagPrefix: 'v'
 minVersion: '0.1.1'
 readme: 'main:README.md'
 hunter: MohammadMahdi-Abdolhosseini
+trackingMode: git
+createdAt: 1795974770000

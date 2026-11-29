@@ -1,4 +1,5 @@
 name: com.mwm.audio.ugui
+aliases: []
 displayName: "MWM Audio uGUI"
 description: "Optional uGUI controls for the MWM Audio package."
 repoUrl: 'https://github.com/MohammadMahdi-Abdolhosseini/com.mwm.audio.ugui'
@@ -10,3 +11,5 @@ gitTagPrefix: 'v'
 minVersion: '0.1.0'
 readme: 'main:README.md'
 hunter: MohammadMahdi-Abdolhosseini
+trackingMode: git
+createdAt: 1795974770000
