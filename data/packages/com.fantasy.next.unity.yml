@@ -1,0 +1,15 @@
+name: com.fantasy.next.unity
+displayName: Fantasy.Next.Unity
+description: >-
+  Unity client for the Fantasy Next framework: TCP sessions, RPC calls,
+  server push messages and roaming.
+repoUrl: https://github.com/qq362946/Fantasy-Next.Unity
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - network
+gitTagPrefix: ''
+minVersion: '1.0.0'
+trackingMode: git
+readme: 'main:README.md'
+hunter: qq362946
