@@ -1,9 +1,10 @@
-name: com.doji.pngcs
-aliases: []
+name: tools.doji.pngcs
+aliases:
+  - com.doji.pngcs
 displayName: PNGCS
 description: PNG image encoding in C#
-repoUrl: https://github.com/julienkay/com.doji.pngcs
-trackingMode: git
+repoUrl: https://github.com/julienkay/tools.doji.pngcs
+trackingMode: githubRelease
 parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License
@@ -13,6 +14,6 @@ topics:
 hunter: julienkay
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '0.1.0'
 readme: master:README.md
 createdAt: 1708193764416

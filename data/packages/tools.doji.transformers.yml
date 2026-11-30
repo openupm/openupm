@@ -1,11 +1,12 @@
-name: com.doji.transformers
-aliases: []
+name: tools.doji.transformers
+aliases:
+  - com.doji.transformers
 displayName: Transformers
 description: >-
   State-of-the-art transformer models to perform tasks on different modalities
   such as text, vision, and audio with Unity Sentis
-repoUrl: https://github.com/julienkay/com.doji.transformers
-trackingMode: git
+repoUrl: https://github.com/julienkay/tools.doji.transformers
+trackingMode: githubRelease
 parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License

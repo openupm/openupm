@@ -1,0 +1,21 @@
+name: tools.doji.formats.gguf
+aliases: []
+displayName: GGUF Format
+description: >-
+  Reads GGUF model files (the format of llama.cpp): metadata, tensor table, and
+  tensor data, with Burst jobs that convert the tensors to float32 or float16.
+repoUrl: https://github.com/julienkay/tools.doji.formats.gguf
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - data-management
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796155625667

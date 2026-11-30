@@ -1,9 +1,10 @@
-name: com.doji.diffusers
-aliases: []
+name: tools.doji.diffusers
+aliases:
+  - com.doji.diffusers
 displayName: Diffusers
 description: Run diffusion models for image generation with Unity Sentis
-repoUrl: https://github.com/julienkay/com.doji.diffusers
-trackingMode: git
+repoUrl: https://github.com/julienkay/tools.doji.diffusers
+trackingMode: githubRelease
 parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License
