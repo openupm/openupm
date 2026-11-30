@@ -1,0 +1,24 @@
+name: com.refinery89.sdk.mediation-base
+aliases: []
+displayName: Refinery89 Mediation Base
+description: >-
+  Base module for the Refinery89 Google Mobile Ads mediation stack. Handles the
+  AdMob/GAM mediation custom event adapter communication and calls the ad
+  sources you add (Google, R89, or R89 Base). Every ad source addon is optional,
+  but at least one is needed for mediation to work.
+repoUrl: https://github.com/R89SDK/R89MediationAdapterModularUnity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: ''
+topics:
+  - mobile
+  - services
+  - utilities
+hunter: R89SDK
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.refinery89.sdk.mediation-base/README.md
+createdAt: 1796034717206
