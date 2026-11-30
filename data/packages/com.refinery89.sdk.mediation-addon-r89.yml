@@ -1,0 +1,23 @@
+name: com.refinery89.sdk.mediation-addon-r89
+aliases: []
+displayName: Refinery89 Mediation Addon - R89 (All-in-one)
+description: >-
+  Non-modular Refinery89 addon. This variant bundles every supported mediation
+  adapter in a single module. Use it when you want all adapters without
+  selecting them individually.
+repoUrl: https://github.com/R89SDK/R89MediationAdapterModularUnity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: ''
+topics:
+  - mobile
+  - services
+  - utilities
+hunter: R89SDK
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.refinery89.sdk.mediation-addon-r89/README.md
+createdAt: 1796034844761
