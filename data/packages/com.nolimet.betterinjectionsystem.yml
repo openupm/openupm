@@ -1,4 +1,5 @@
 name: com.nolimet.betterinjectionsystem
+aliases: []
 displayName: Better Injection System
 description: >-
   A strict, layered dependency injection system for Unity. Maps bind types on layers that can be torn down as a whole,
