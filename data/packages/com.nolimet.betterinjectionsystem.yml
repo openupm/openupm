@@ -1,0 +1,21 @@
+name: com.nolimet.betterinjectionsystem
+aliases: []
+displayName: Better Injection System
+description: >-
+  A strict, layered dependency injection system for Unity. Maps bind types on layers that can be torn down as a whole,
+  injection is all-or-nothing, and a bundled Roslyn analyzer catches mistakes at compile time.
+repoUrl: 'https://github.com/nolimet/Better-Injection-System-UPM'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+trackingMode: githubRelease
+image: ''
+imageFit: cover
+readme: 'main:README.md'
+hunter: nolimet
+createdAt: 1796075652525
