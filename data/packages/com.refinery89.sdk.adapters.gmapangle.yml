@@ -1,0 +1,23 @@
+name: com.refinery89.sdk.adapters.gmapangle
+aliases: []
+displayName: Refinery89 GMA Adapter - Pangle
+description: >-
+  Refinery89 modular mediation adapter for Pangle. Resolves the native Android
+  and iOS libraries for the Pangle line item. Requires the Refinery89 mediation
+  base and the R89 Base addon module.
+repoUrl: https://github.com/R89SDK/R89MediationAdapterModularUnity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: ''
+topics:
+  - mobile
+  - services
+  - utilities
+hunter: R89SDK
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.refinery89.sdk.adapters.gmapangle/README.md
+createdAt: 1796035622583
