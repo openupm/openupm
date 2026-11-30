@@ -1,0 +1,23 @@
+name: com.refinery89.sdk.adapters.gmapubmatic
+aliases: []
+displayName: Refinery89 GMA Adapter - PubMatic
+description: >-
+  Refinery89 modular mediation adapter for PubMatic. Resolves the native Android
+  and iOS libraries for the PubMatic line item. Requires the Refinery89
+  mediation base and the R89 Base addon module.
+repoUrl: https://github.com/R89SDK/R89MediationAdapterModularUnity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: ''
+topics:
+  - mobile
+  - services
+  - utilities
+hunter: R89SDK
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.refinery89.sdk.adapters.gmapubmatic/README.md
+createdAt: 1796035645217
