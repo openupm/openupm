@@ -1,0 +1,25 @@
+name: com.miradorworks.settings
+aliases: []
+displayName: MiradorWorks Settings Wizard
+description: >-
+  Modular game settings system: pick only the settings your game needs, add your
+  own by inheriting from a base class, and connect any save system. Includes
+  display, URP graphics, audio and language settings.
+repoUrl: https://github.com/Goblanch/mw-settings-wizard
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://res.cloudinary.com/dq864n8zn/image/upload/v1796126856/banner-600x300_nyy5hj.png
+topics:
+  - audio
+  - frameworks
+  - localization
+  - utilities
+hunter: Goblanch
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796126979227
