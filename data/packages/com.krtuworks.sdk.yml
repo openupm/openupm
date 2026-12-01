@@ -1,4 +1,5 @@
 name: com.krtuworks.sdk
+aliases: []
 displayName: Krtuworks SDK
 description: >-
   Krtuworks ID sign-in and guests, sessions, events, progress, cloud files and
