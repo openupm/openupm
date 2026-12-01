@@ -1,0 +1,19 @@
+name: com.deusald.deusaldunitytools.camerashake
+aliases: []
+displayName: Deusald Unity Tools - Camera Shake
+description: 'Camera shake component driven by Camera Shake Settings assets: layered Perlin noise with a falloff curve, light, medium and heavy presets.'
+repoUrl: https://github.com/Deusald/DeusaldUnityTools
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.deusald.deusaldunitytools.camerashake-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - camera
+hunter: Deusald
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '4.3.0'
+readme: main:README.md
+createdAt: 1796147334162
