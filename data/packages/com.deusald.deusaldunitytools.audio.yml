@@ -1,0 +1,19 @@
+name: com.deusald.deusaldunitytools.audio
+aliases: []
+displayName: Deusald Unity Tools - Audio
+description: 'Pooled audio playback from AudioAsset ScriptableObjects: random clips, volume and pitch, looping, sound and music mixer routing and replay throttling. Requires UniTask.'
+repoUrl: https://github.com/Deusald/DeusaldUnityTools
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.deusald.deusaldunitytools.audio-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - audio
+hunter: Deusald
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '4.2.0'
+readme: main:README.md
+createdAt: 1796140757517

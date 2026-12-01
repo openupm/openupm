@@ -1,0 +1,19 @@
+name: com.deusald.deusaldunitytools.sprites
+aliases: []
+displayName: Deusald Unity Tools - Sprites
+description: 'Late binding of sprite atlases loaded with Addressables: answers SpriteAtlasManager requests, queues early ones and joins loads in progress. Requires UniTask and Addressables.'
+repoUrl: https://github.com/Deusald/DeusaldUnityTools
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.deusald.deusaldunitytools.sprites-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - sprite-management
+hunter: Deusald
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '4.2.0'
+readme: main:README.md
+createdAt: 1796140757519

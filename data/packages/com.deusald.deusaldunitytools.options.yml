@@ -1,0 +1,20 @@
+name: com.deusald.deusaldunitytools.options
+aliases: []
+displayName: Deusald Unity Tools - Options
+description: 'Game options defined as assets in panels and sections, with per-platform defaults, saving, a localization key picker and a generated typed options manager. Requires UniTask.'
+repoUrl: https://github.com/Deusald/DeusaldUnityTools
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.deusald.deusaldunitytools.options-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - utilities
+  - localization
+hunter: Deusald
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '4.2.0'
+readme: main:README.md
+createdAt: 1796140757520

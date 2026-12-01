@@ -1,0 +1,19 @@
+name: com.deusald.deusaldunitytools.loading
+aliases: []
+displayName: Deusald Unity Tools - Loading
+description: 'Staged loading of game contexts defined by your own enum: unload and load tasks and actions per stage, progress and completion events. Requires UniTask.'
+repoUrl: https://github.com/Deusald/DeusaldUnityTools
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.deusald.deusaldunitytools.loading-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - frameworks
+hunter: Deusald
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '4.2.0'
+readme: main:README.md
+createdAt: 1796140757518
