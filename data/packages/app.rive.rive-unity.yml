@@ -14,7 +14,7 @@ topics:
   - gui
 hunter: afjk
 gitTagPrefix: ''
-gitTagIgnore: ''
-minVersion: ''
+gitTagIgnore: '-(canary|exp)\.'
+minVersion: '0.4.0'
 readme: main:README.md
 createdAt: 1757060094543
