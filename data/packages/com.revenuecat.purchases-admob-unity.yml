@@ -1,0 +1,21 @@
+name: com.revenuecat.purchases-admob-unity
+aliases: []
+displayName: RevenueCat AdMob adapter for Unity
+description: >-
+  Connects the Google Mobile Ads Unity plugin to RevenueCat's ad tracking and
+  reward verification. Supports iOS and Android.
+repoUrl: https://github.com/RevenueCat/purchases-unity
+trackingMode: githubRelease
+githubReleaseAssetName: com.revenuecat.purchases-admob-unity.tgz
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - mobile
+hunter: RevenueCat
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 11.0.1
+readme: main:RevenueCatAdMob/README.md
+createdAt: 1796118610064
