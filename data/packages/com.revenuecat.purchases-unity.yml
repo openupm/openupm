@@ -13,7 +13,7 @@ topics:
 hunter: RevenueCat
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '11.1.0'
 image: ''
 readme: 'main:README.md'
 readme_zhCN: ''
