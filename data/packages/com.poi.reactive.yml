@@ -1,0 +1,11 @@
+name: com.poi.reactive
+displayName: Reactive
+description: Reactive fields and watchers for Unity using compile-time IL weaving.
+repoUrl: 'https://github.com/Maiden1969/Reactive'
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+minVersion: '0.1.0'
+readme: 'main:README.md'
+hunter: Maiden1969
