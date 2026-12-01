@@ -1,0 +1,20 @@
+name: tools.doji.onnx-model-loader
+aliases: []
+displayName: ONNX Model Loader
+description: >-
+  A runtime ONNX model loader for Unity Inference Engine
+repoUrl: https://github.com/julienkay/tools.doji.onnx-model-loader
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - utilities
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796162399274

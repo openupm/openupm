@@ -18,6 +18,6 @@ topics:
 hunter: julienkay
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '0.2.0'
 readme: master:README.md
 createdAt: 1706572320330
