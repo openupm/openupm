@@ -1,0 +1,17 @@
+name: com.krtuworks.sdk
+displayName: Krtuworks SDK
+description: >-
+  Krtuworks ID sign-in and guests, sessions, events, progress, cloud files and
+  remote config for Unity games and apps.
+repoUrl: 'https://github.com/krtuworks/krtuworks-sdk-unity'
+trackingMode: git
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+topics:
+  - services
+  - integration
+hunter: krtuworks
+gitTagPrefix: ''
+gitTagIgnore: ''
+createdAt: 1796131235399
+readme: 'main:README.md'
