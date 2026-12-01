@@ -16,6 +16,6 @@ topics:
 hunter: RevenueCat
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: 8.4.0
+minVersion: '11.1.0'
 readme: main:README.md
 createdAt: 1761209975056
