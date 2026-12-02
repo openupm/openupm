@@ -1,0 +1,21 @@
+name: tools.doji.formats.safetensors
+aliases: []
+displayName: Safetensors Format
+description: >-
+  Reads safetensors model files (the format of Hugging Face): header, tensor
+  table, and tensor data, with Burst jobs that convert the tensors to float32.
+repoUrl: https://github.com/julienkay/tools.doji.formats.safetensors
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - data-management
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796155629388

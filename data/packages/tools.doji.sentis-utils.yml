@@ -1,9 +1,10 @@
-name: com.doji.sentis-utils
-aliases: []
+name: tools.doji.sentis-utils
+aliases:
+  - com.doji.sentis-utils
 displayName: Sentis Utils
 description: A small collection of utility scripts and extensions for Unity Sentis
-repoUrl: https://github.com/julienkay/com.doji.sentis-utils
-trackingMode: git
+repoUrl: https://github.com/julienkay/tools.doji.sentis-utils
+trackingMode: githubRelease
 parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License
@@ -14,6 +15,6 @@ topics:
 hunter: julienkay
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '0.2.0'
 readme: master:README.md
 createdAt: 1723825427944
