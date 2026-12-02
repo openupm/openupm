@@ -1,0 +1,9 @@
+name: com.figix.material-controller
+displayName: Material Controller
+description: Per-renderer material overrides, prefab previews and optional build-time baking.
+repoUrl: https://github.com/Figix/unity-material-controller
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: Figix
