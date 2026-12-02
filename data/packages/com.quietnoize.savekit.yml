@@ -1,0 +1,20 @@
+name: com.quietnoize.savekit
+aliases: []
+displayName: QuietNoize's SaveKit
+description: >-
+  A flexible save system for Unity with scene state serialization and
+  customizable component serializers.
+repoUrl: https://github.com/QuietNoize/SaveKit
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: ''
+licenseName: CC BY 4.0
+image: https://github.com/QuietNoize/SaveKit/blob/main/cover.png?raw=true
+topics:
+  - frameworks
+hunter: QuietNoize
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796173886490
