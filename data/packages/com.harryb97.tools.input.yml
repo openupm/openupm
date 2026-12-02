@@ -1,0 +1,21 @@
+name: com.harryb97.tools.input
+aliases: []
+displayName: 'HarryTools Input'
+description: 'Capa sobre el Input System: cambio de mapeados con pila, detección de dispositivo, rebinding con guardado, ajustes de control e iconos de las acciones en el texto.'
+repoUrl: 'https://github.com/HarryB977/HarryTools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - input-management
+hunter: HarryB977
+gitTagPrefix: 'input/'
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:Packages/com.harryb97.tools.input/README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1796213059000
