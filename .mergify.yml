@@ -9,7 +9,7 @@ pull_request_rules:
       - "#removed-files=0"
       - "author!=tuha263"
       - -conflict
-      - "status-success~=Data validation"
+      - "check-success~=Data validation"
     actions:
       merge:
         method: merge
