@@ -1,0 +1,15 @@
+name: com.zen.data
+displayName: Base Data
+description: >-
+  Base for Unity mobile games, the data layer: save (DataManager, JSON + AES), GameConfig, Firebase (Analytics, Remote Config, Crashlytics), currency, rewards, IAP, missions, daily login, achievements, notifications, settings.
+repoUrl: 'https://github.com/zendios/base'
+trackingMode: git
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: zendios
+gitTagPrefix: ''
+gitTagIgnore: ''
+createdAt: 1796213115128
+readme: 'main:README.md'
