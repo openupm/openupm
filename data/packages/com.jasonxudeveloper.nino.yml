@@ -19,6 +19,6 @@ topics:
   - utilities
 hunter: JasonXuDeveloper
 gitTagIgnore: '-(alpha|beta|rc)\.'
-minVersion: ''
+minVersion: '4.0.0-preview.210'
 readme: main:README.md
 createdAt: 1731484055162
