@@ -20,6 +20,6 @@ topics:
 hunter: googleads
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '11.7.0'
 readme: main:README.md
 createdAt: 1711671887312
