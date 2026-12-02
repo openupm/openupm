@@ -12,7 +12,7 @@ topics:
 hunter: JesseTG
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '0.3.23'
 image: >-
   https://github.com/netpyoung/unity.webp/raw/bf2212ff2c87cb23874ef8ff6b58762171582873/webplogo.png
 readme: 'master:README.md'
