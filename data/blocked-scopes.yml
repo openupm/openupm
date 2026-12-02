@@ -360,3 +360,6 @@ scopes:
 - com.mwm.persistence
 - com.mwm.pool
 - com.mwm.tick
+
+# Replaced by tools.doji.tokenizers; the upstream repository is archived
+- com.doji.sentencepiece

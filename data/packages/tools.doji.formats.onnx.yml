@@ -1,0 +1,20 @@
+name: tools.doji.formats.onnx
+aliases: []
+displayName: ONNX Format
+description: >-
+  A standalone ONNX parser (no runtime protobuf dependency)
+repoUrl: https://github.com/julienkay/tools.doji.formats.onnx
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - data-management
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796155865823

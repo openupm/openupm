@@ -1,0 +1,21 @@
+name: tools.doji.model-hub
+aliases: []
+displayName: AI Model Hub
+description: >-
+  Downloads and imports AI models from the Hugging Face Hub into Unity Sentis,
+  in the Editor and in players. Not affiliated with Hugging Face.
+repoUrl: https://github.com/julienkay/tools.doji.model-hub
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - asset-management
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796162402905
