@@ -1,0 +1,21 @@
+name: com.harryb97.tools.gameflow
+aliases: []
+displayName: 'HarryTools Game Flow'
+description: 'Estados de juego con transiciones que ejecutan cargas por fases y publican su progreso.'
+repoUrl: 'https://github.com/HarryB977/HarryTools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+hunter: HarryB977
+gitTagPrefix: 'gameflow/'
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:Packages/com.harryb97.tools.gameflow/README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1796307415000
