@@ -1,0 +1,22 @@
+name: com.tn.astc-texture-optimizer
+aliases: []
+displayName: ASTC Texture Optimizer
+description: >-
+  Editor-only tool that evaluates actual Android ASTC import results per texture
+  and recommends the smallest ASTC block size / compressor quality that
+  satisfies quality thresholds. Targets textures under Assets/ only.
+repoUrl: https://github.com/tomoyuki710/ASTCTextureOptimizer
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - editor-enhancement
+  - utilities
+hunter: ilterbilguven
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.en.md
+createdAt: 1796298440296
