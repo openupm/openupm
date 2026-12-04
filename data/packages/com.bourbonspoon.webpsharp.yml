@@ -1,0 +1,23 @@
+name: com.bourbonspoon.webpsharp
+aliases: []
+displayName: WebPSharp
+description: >-
+  WebP in pure C#: a port of libwebp with no native plugins, so it runs on every
+  platform Unity builds for, WebGL and iOS included. Decode (lossy, lossless,
+  alpha, animation, scaled, cropped) straight into a Texture2D; encode lossy,
+  lossless or animated WebP with every libwebp option, byte-identical to libwebp.
+repoUrl: 'https://github.com/bourbonspoon/WebPSharp'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: BSD-3-Clause
+licenseName: BSD 3-Clause "New" or "Revised" License
+topics:
+  - utilities
+  - asset-management
+hunter: bourbonspoon
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:unity/com.bourbonspoon.webpsharp/README.md'
+createdAt: 1796404923810
