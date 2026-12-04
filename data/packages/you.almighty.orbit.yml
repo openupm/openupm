@@ -15,7 +15,7 @@ topics:
 hunter: founden-bot
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '1.2.0'
 readme: 'main:README.md'
 readme_zhCN: ''
 displayName_zhCN: ''
