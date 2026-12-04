@@ -1,0 +1,23 @@
+name: com.marcaguera.unity-ui-agent
+aliases: []
+displayName: Unity UI Agent (MCP)
+description: >-
+  Lets AI agents such as Claude Code build and inspect uGUI layouts in the
+  Unity Editor through the Model Context Protocol (MCP). Includes an Editor
+  bridge and a Python MCP server.
+repoUrl: https://github.com/maguera93/unity-ui-agent-mcp
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - editor-enhancement
+  - gui
+hunter: maguera93
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796401414000
