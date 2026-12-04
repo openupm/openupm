@@ -1,0 +1,18 @@
+name: com.paveltphp.scenesonar
+aliases: []
+displayName: SceneSonar
+description: Geometry telemetry for AI agents - per-frame penetration, gaps and contacts between a body and everything around it, as an event stream plus point clouds.
+repoUrl: 'https://github.com/PaveltPhP/scene-sonar'
+trackingMode: git
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - debugging-and-logging
+  - physics
+  - ai
+hunter: PaveltPhP
+gitTagPrefix: ''
+gitTagIgnore: ''
+image: null
+createdAt: 1796396775785
+readme: 'master:README.md'
