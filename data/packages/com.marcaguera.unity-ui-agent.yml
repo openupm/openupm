@@ -14,7 +14,7 @@ image: ''
 topics:
   - ai
   - editor-enhancement
-  - ui
+  - gui
 hunter: maguera93
 gitTagPrefix: ''
 gitTagIgnore: ''
