@@ -1,0 +1,23 @@
+name: you.almighty.orbit
+aliases: []
+displayName: 'Almighty 3D Orbit Viewer'
+description: 'Drop-in Unity 3D orbit camera and textured GLB/FBX preview setup for AI-generated, rigged, and animated game assets from Almighty 3D Studio.'
+repoUrl: 'https://github.com/founden-bot/almighty-orbit-unity'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - asset-management
+  - camera
+hunter: founden-bot
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.2.0'
+readme: 'main:README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1796346476132
