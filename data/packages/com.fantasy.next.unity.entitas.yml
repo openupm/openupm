@@ -1,0 +1,30 @@
+name: com.fantasy.next.unity.entitas
+aliases: []
+displayName: Fantasy.Next.Unity.Entitas
+description: >-
+  Entity system for Unity, the same one the Fantasy Next server uses: entities,
+  components, and Awake / Update / Destroy systems registered by a source
+  generator. No networking in this package; a Scene is only the root that
+  entities belong to, create as many as you need with Scene.Create().
+
+
+  To run the source generator on your own assemblies, add FANTASY to Scripting
+  Define Symbols, or put a csc.rsp containing -define:FANTASY next to your
+  assembly definition.
+repoUrl: https://github.com/qq362946/Fantasy-Next.Unity.Entitas
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: ''
+licenseName: MIT
+image: ''
+topics:
+  - 2d
+  - ai
+  - code-generation
+  - dots-and-ecs
+hunter: qq362946
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:LICENSE.md
+createdAt: 1796390064062
