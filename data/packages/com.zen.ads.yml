@@ -1,0 +1,21 @@
+name: com.zen.ads
+aliases: []
+displayName: Base Ads
+description: >-
+  The ads of Base for Unity mobile games: AdsManager over AdMob and the AdZative native waterfall, splash,
+  UMP consent, ATT, AppsFlyer, in-app review / update. Needs com.zen.data.
+repoUrl: https://github.com/zendios/base
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - frameworks
+  - mobile
+hunter: zendios
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:com.zen.ads/README.md
+createdAt: 1796213115128
