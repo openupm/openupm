@@ -1,0 +1,19 @@
+name: com.garume.uniaquarium
+aliases: []
+displayName: UniAquarium
+description: Create your aquarium in Unity Editor.
+repoUrl: https://github.com/Garume/UniAquarium
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://github.com/Garume/UniAquarium/assets/80187947/77a5f4fa-c0a1-4a40-b9eb-944358e115d3
+topics:
+  - editor-enhancement
+hunter: Garume
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796468507064
