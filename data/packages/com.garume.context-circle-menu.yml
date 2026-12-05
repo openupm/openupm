@@ -1,0 +1,19 @@
+name: com.garume.context-circle-menu
+aliases: []
+displayName: Context Circle Menu
+description: Open a circle menu in your Scene view to quickly execute user-defined methods, enhancing workflow efficiency.
+repoUrl: https://github.com/Garume/ContextCircleMenu
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/Garume/ContextCircleMenu/master/docs/ContextCircleMenu%20Logo.png
+topics:
+  - editor-enhancement
+hunter: Garume
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796468507063
