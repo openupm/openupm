@@ -1,0 +1,20 @@
+name: com.garume.unity-redux-middleware
+aliases: []
+displayName: Unity Redux Middleware
+description: Unity Redux Middleware enhances AppUI Redux in Unity with domain-specific middleware and R3 for reactive extensions.
+repoUrl: https://github.com/Garume/Unity-Redux-Middleware
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/Garume/Unity-Redux-Middleware/master/docs/image.png
+topics:
+  - frameworks
+  - data-management
+hunter: Garume
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796468507065
