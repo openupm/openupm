@@ -1,0 +1,19 @@
+name: com.garume.meat-motion
+aliases: []
+displayName: MeatMotion
+description: Fast, seekable tweens for Unity, with a LitMotion-compatible API.
+repoUrl: https://github.com/Garume/MeatMotion
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/Garume/MeatMotion/main/docs/assets/social.png
+topics:
+  - animation
+hunter: Garume
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796468507062
