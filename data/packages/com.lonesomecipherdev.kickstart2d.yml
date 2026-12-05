@@ -1,0 +1,23 @@
+name: com.lonesomecipherdev.kickstart2d
+aliases: []
+displayName: Kickstart2D
+description: >-
+  A lightweight Unity 6 2D toolkit with 2D Doctor diagnostics & Markdown reports, Fast Play Mode readiness, Asset Studio slicing & lossless animations, persistent Play-Mode tweaks, and native 2D menus.
+repoUrl: https://github.com/lonesomecipherdev/Kickstart2D
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/lonesomecipherdev/Kickstart2D/gh-pages/assets/cover.png
+topics:
+  - 2d
+  - asset-management
+  - debugging-and-logging
+  - editor-enhancement
+hunter: lonesomecipherdev
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796508206312
