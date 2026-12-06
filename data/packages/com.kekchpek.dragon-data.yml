@@ -1,0 +1,15 @@
+name: com.kekchpek.dragon-data
+aliases: []
+displayName: DragonData
+description: Game data and saves for Unity projects.
+repoUrl: https://github.com/kekchpek/DragonData
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - data-management
+hunter: kekchpek
+minVersion: '0.4.1'
+readme: master:README.md
+createdAt: 1796578694966
