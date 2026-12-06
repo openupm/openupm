@@ -7,8 +7,8 @@ description: >-
 repoUrl: https://github.com/QuietNoize/SaveKit
 trackingMode: git
 parentRepoUrl: null
-licenseSpdxId: CC-BY-4.0
-licenseName: Creative Commons Attribution 4.0 International
+licenseSpdxId: MPL-2.0
+licenseName: Mozilla Public License 2.0
 image: https://github.com/QuietNoize/SaveKit/blob/main/cover.png?raw=true
 topics:
   - frameworks
