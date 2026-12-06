@@ -1,0 +1,19 @@
+name: com.matbcontrol.affinity-ui-exporter
+aliases: []
+displayName: Unity UI Exporter for Affinity
+description: Imports UI screens exported from Affinity by Canva as uGUI prefabs with live TextMeshPro text.
+repoUrl: https://github.com/matbcontrol/affinity-ui-exporter
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://raw.githubusercontent.com/matbcontrol/affinity-ui-exporter/main/docs/images/game-unity.jpg
+topics:
+  - gui
+  - integration
+hunter: matbcontrol
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796555135116
