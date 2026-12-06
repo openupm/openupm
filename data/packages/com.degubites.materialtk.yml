@@ -1,0 +1,19 @@
+name: com.degubites.materialtk
+aliases: []
+displayName: MaterialTK
+description: Material 3-inspired runtime UI components for Unity UI Toolkit.
+repoUrl: https://github.com/degubites/MaterialTK
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: BSD-3-Clause
+licenseName: BSD 3-Clause "New" or "Revised" License
+image: ''
+topics:
+  - frameworks
+  - gui
+hunter: nicotina04
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796544561186
