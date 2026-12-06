@@ -1,0 +1,26 @@
+name: com.bilgehandk.flint.core
+aliases: []
+displayName: Flint Core
+description: >-
+  Data-oriented 2D engine core: ECS storage, command buffer, fixed timestep.
+repoUrl: 'https://github.com/bilgehandk/FlintEngine'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - dots-and-ecs
+  - 2d
+  - frameworks
+  - sprite-management
+  - parallelism-and-concurrency
+hunter: bilgehandk
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 0.1.1
+image: https://raw.githubusercontent.com/bilgehandk/FlintEngine/main/Docs/images/cover-600x300.png
+readme: 'main:README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1796591004666
