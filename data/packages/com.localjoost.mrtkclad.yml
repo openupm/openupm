@@ -1,0 +1,23 @@
+name: com.localjoost.mrtkclad
+displayName: MRTKCLAD
+description: >-
+  Lets a coding agent or test script drive real MRTK3 interactions in the Unity
+  Editor: articulated hands, eye gaze, head, voice, assertions and screenshots,
+  through Unity Pipeline commands and MCP. Requires MRTK3 (input, UX core and
+  spatial manipulation) in the project; without it the package stays inactive.
+repoUrl: https://github.com/LocalJoost/MRTKCLAD
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - ar-and-vr
+  - editor-enhancement
+  - testing
+  - ai
+  - debugging-and-logging
+hunter: LocalJoost
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: https://raw.githubusercontent.com/LocalJoost/MRTKCLAD/main/docs/mrtkclad-hands.png
+readme: main:README.md
