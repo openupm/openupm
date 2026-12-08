@@ -1,0 +1,20 @@
+name: com.pushee.sdk
+aliases: []
+displayName: Pushee
+description: Push notifications, in-app messages and a message inbox for Unity games
+  and apps on iOS and Android, hosted in the EU by Pushee.
+repoUrl: https://github.com/pusheedotio/pushee-unity
+trackingMode: git
+parentRepoUrl: null
+licenseName: MIT License
+licenseSpdxId: MIT
+image: ''
+topics:
+- integration
+- utilities
+hunter: fwartner
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796671433000
