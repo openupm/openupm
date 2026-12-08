@@ -8,7 +8,7 @@ repoUrl: https://github.com/BlueCogwheel/solidsprite
 trackingMode: git
 parentRepoUrl: null
 licenseSpdxId: MPL-2.0
-licenseName: MPL-2.0
+licenseName: Mozilla Public License 2.0
 image: >-
   https://raw.githubusercontent.com/BlueCogwheel/solidsprite/main/docs/media/hero_split.png
 topics:
