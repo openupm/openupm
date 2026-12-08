@@ -1,8 +1,10 @@
 name: com.hozer.utilities
+aliases: []
 displayName: hoZer's Utilities
 description: State machines, attributes and modifiers, a dialogue manager and a GPU sprite flipbook.
 repoUrl: 'https://github.com/hoZer347/hoZer-Utilities'
 parentRepoUrl: null
+trackingMode: git
 licenseSpdxId: MIT
 licenseName: MIT License
 topics:
