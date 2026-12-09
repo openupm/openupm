@@ -1,0 +1,23 @@
+name: jp.co.cyberagent.air-sticker
+aliases: []
+displayName: Air Sticker
+description: >-
+  Air Sticker is a decal system that addresses the limitations of URP decals and
+  has a low impact on performance.
+repoUrl: https://github.com/CyberAgentGameEntertainment/AirSticker
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://github.com/CyberAgentGameEntertainment/AirSticker/blob/main/Documentation/AirSticker_logo_dark.png?raw=true
+topics:
+  - frameworks
+  - particles-and-effects
+  - utilities
+hunter: ilterbilguven
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796812470374
