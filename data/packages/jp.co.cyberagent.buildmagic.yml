@@ -1,0 +1,19 @@
+name: jp.co.cyberagent.buildmagic
+aliases: []
+displayName: Build Magic
+description: Build Magic
+repoUrl: https://github.com/CyberAgentGameEntertainment/BuildMagic
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - frameworks
+  - utilities
+hunter: ilterbilguven
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796812604921
