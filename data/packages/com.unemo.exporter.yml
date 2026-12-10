@@ -1,0 +1,19 @@
+name: com.unemo.exporter
+aliases: []
+displayName: Unemo Project Exporter
+description: Export Unity scenes, prefabs, meshes, materials, textures and sprites to .unemopkg files for UnemoEditor.
+repoUrl: https://github.com/inseong/UnemoUnityExporter
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - asset-management
+  - editor-enhancement
+hunter: inseong
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1796891585434
