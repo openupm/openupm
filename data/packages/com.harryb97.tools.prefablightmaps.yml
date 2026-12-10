@@ -1,0 +1,21 @@
+name: com.harryb97.tools.prefablightmaps
+aliases: []
+displayName: 'HarryTools Prefab Lightmaps'
+description: 'Lightmaps horneados por prefab: se hornea el prefab una vez y sus lightmaps, el estado horneado de sus luces y su shadowmask se aplican a cada instancia en tiempo de ejecución.'
+repoUrl: 'https://github.com/HarryB977/HarryTools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - level-design
+hunter: HarryB977
+gitTagPrefix: 'prefablightmaps/'
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:Packages/com.harryb97.tools.prefablightmaps/README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1796914642000
