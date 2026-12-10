@@ -1,0 +1,21 @@
+name: com.stonekiln.spels-diecast
+aliases: []
+displayName: SPELs-DIecast
+description: >-
+  VContainer の DI と R3 のイベントの上に、個体ごとのスコープ（Scopes）、Prefab の事前生成と
+  Factory（Prefabs）、型付きイベント通信（Events）、使用期間とプーリング（Lifetimes）を載せた Unity 用フレームワーク。
+repoUrl: https://github.com/stonekiln/SPELs-DIecast
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - editor-enhancement
+  - frameworks
+hunter: stonekiln
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 1.0.0
+readme: main:Packages/com.stonekiln.spels-diecast/README.md
+createdAt: 1796882853092
