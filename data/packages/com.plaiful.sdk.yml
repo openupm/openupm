@@ -1,0 +1,21 @@
+name: com.plaiful.sdk
+aliases: []
+displayName: Plaiful SDK
+description: >-
+  Connect a Unity game to the Plaiful platform: sign-in, player profiles, content and assets kept on the device, the
+  live socket, OVID quests and narrative, THESPIS characters, the wallet and analytics.
+repoUrl: 'https://github.com/Mana-Burn/plaiful-unity'
+trackingMode: git
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+topics:
+  - services
+  - integration
+  - network
+  - ai
+hunter: mrfrostycakes
+gitTagPrefix: ''
+gitTagIgnore: ''
+image: ''
+readme: 'main:README.md'
+createdAt: 1796446169136
