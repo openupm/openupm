@@ -1,0 +1,22 @@
+name: com.jeomseon.unity.asset-usage
+aliases: []
+displayName: Jeomseon Unity Asset Usage
+description: >-
+  Read-only editor queries for asset dependencies and usages, with an optional MCP for Unity tool.
+repoUrl: https://github.com/jeomseon0516/Unity.AssetUsage
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - asset-management
+  - debugging-and-logging
+  - editor-enhancement
+  - utilities
+hunter: jeomseon0516
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 0.1.0
+readme: main:README.md
+createdAt: 1796943410846
