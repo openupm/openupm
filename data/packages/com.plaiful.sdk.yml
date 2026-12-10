@@ -1,4 +1,5 @@
 name: com.plaiful.sdk
+aliases: []
 displayName: Plaiful SDK
 description: >-
   Connect a Unity game to the Plaiful platform: sign-in, player profiles, content and assets kept on the device, the
