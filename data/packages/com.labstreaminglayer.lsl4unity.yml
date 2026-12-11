@@ -1,0 +1,20 @@
+name: com.labstreaminglayer.lsl4unity
+aliases: []
+displayName: labstreaminglayer for Unity
+description: >-
+  Lab Streaming Layer (liblsl) bindings, inlet and outlet components, and
+  samples for Unity.
+repoUrl: https://github.com/labstreaminglayer/LSL4Unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - integration
+  - network
+hunter: M-Colley
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1796979719864
