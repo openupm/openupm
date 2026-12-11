@@ -1,0 +1,21 @@
+name: com.waveloop.clipeditor
+aliases: []
+displayName: Clip Editor
+description: >-
+  Trim, normalize and mono AudioClips from their preview. Start/end markers,
+  zero-crossing edges, 1 ms fades, FFT waterfall, waveform thumbnails.
+repoUrl: 'https://github.com/ELI7VH/clip-editor-unity'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - audio
+  - editor-enhancement
+hunter: ELI7VH
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:README.md'
+createdAt: 1797002400000
