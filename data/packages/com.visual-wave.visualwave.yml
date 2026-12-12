@@ -1,0 +1,22 @@
+name: com.visual-wave.visualwave
+aliases: []
+displayName: Visual Wave
+description: >-
+  Script-driven visual novel framework: .vwso scenario files, swappable screen
+  handlers, one-click project setup and an MCP server for AI-assisted
+  development.
+repoUrl: 'https://github.com/Visual-Wave/VisualWave'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+  - ai
+hunter: HyunsuYu
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.1'
+image: ''
+readme: 'main:README.md'
+createdAt: 1797082817640
