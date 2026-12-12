@@ -1,0 +1,22 @@
+name: com.coolishbee.goat-webview
+aliases: []
+displayName: Goat WebView for Unity
+description: >-
+  A Unity webview package with native mobile webviews and macOS/Windows Editor
+  integration.
+repoUrl: https://github.com/coolishbee/goat-webview
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: ''
+licenseName: MIT
+image: ''
+topics:
+  - gui
+  - integration
+  - mobile
+hunter: coolishbee
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: upm:README.md
+createdAt: 1797061961319
