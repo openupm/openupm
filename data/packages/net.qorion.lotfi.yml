@@ -1,0 +1,22 @@
+name: net.qorion.lotfi
+aliases: []
+displayName: Lotfi
+description: >-
+  Exact fuzzy logic for Unity: Mamdani, Takagi-Sugeno and Tsukamoto inference
+  with analytic defuzzification, .fll and .fis import, and a visual model
+  editor.
+repoUrl: 'https://github.com/qorion-net/lotfi'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - ai
+  - utilities
+hunter: Avepy
+gitTagPrefix: upm/
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'upm:README.md'
+createdAt: 1797097266014
