@@ -1,0 +1,22 @@
+name: jp.co.cri-mw.spritestudio.ssplayer-unity
+aliases: []
+displayName: SpriteStudio Player for Unity
+description: >-
+  High-performance player for SpriteStudio animations (.ssab). SpriteStudio is
+  a 2D animation tool: an artist adds bones, mesh deformation and effects to
+  their own illustrations.
+repoUrl: https://github.com/cri-middleware/SSPlayerForUnity
+trackingMode: githubRelease
+githubReleaseAssetName: jp.co.cri-mw.spritestudio.ssplayer-unity.tgz
+parentRepoUrl: null
+licenseSpdxId: BSD-3-Clause
+licenseName: BSD 3-Clause "New" or "Revised" License
+topics:
+  - 2d
+  - animation
+hunter: cri-middleware
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797038520817
