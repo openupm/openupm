@@ -1,0 +1,20 @@
+name: com.turbohttp.complete
+aliases: []
+displayName: TurboHTTP - Complete HTTP Client
+description: >-
+  HTTP/1.1, HTTP/2 and WebSocket client for Unity on raw sockets, with retry,
+  caching, observability and Unity asset handlers.
+repoUrl: 'https://github.com/fatal10110/turboHTTP'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - network
+hunter: fatal10110
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+image: null
+readme: 'main:README.md'
+createdAt: 1797182371090
