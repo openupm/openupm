@@ -11,6 +11,8 @@ githubReleaseAssetName: jp.co.cri-mw.spritestudio.ssplayer-unity.tgz
 parentRepoUrl: null
 licenseSpdxId: BSD-3-Clause
 licenseName: BSD 3-Clause "New" or "Revised" License
+image: >-
+  https://raw.githubusercontent.com/cri-middleware/SSPlayerForUnity/HEAD/docs/en/assets/spra-example.webp
 topics:
   - 2d
   - animation
