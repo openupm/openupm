@@ -1,0 +1,21 @@
+name: com.gogzydev.easy-docfx
+aliases: []
+displayName: Easy DocFX
+description: >-
+  Configure, generate and preview DocFX documentation for your Unity project
+  from Project Settings or CI.
+repoUrl: https://github.com/GogzyDev/easy-docfx-for-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - integration
+  - utilities
+hunter: GogzyDev
+gitTagPrefix: ''
+gitTagIgnore: ^v
+minVersion: ''
+readme: upm:README.md
+createdAt: 1797270140269
