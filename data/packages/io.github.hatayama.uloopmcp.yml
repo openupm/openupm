@@ -12,8 +12,8 @@ image: ''
 topics:
   - ai
 hunter: hatayama
-gitTagPrefix: ''
-gitTagIgnore: '^dispatcher-'
+gitTagPrefix: 'v'
+gitTagIgnore: ''
 minVersion: '3.15.0'
 readme: main:README.md
 createdAt: 1752243020876
