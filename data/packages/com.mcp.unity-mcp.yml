@@ -1,0 +1,19 @@
+name: com.mcp.unity-mcp
+aliases: []
+displayName: Unity MCP
+description: Connect MCP coding agents to the Unity Editor to author scenes, run playtests, compare screenshots and profile performance.
+repoUrl: https://github.com/Deathwing/unity-mcp
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - ai
+  - editor-enhancement
+  - testing
+gitTagPrefix: v
+minVersion: '1.6.3'
+trackingMode: git
+image: https://raw.githubusercontent.com/Deathwing/unity-mcp/main/website/public/social-card.png
+imageFit: contain
+readme: 'main:README.md'
+hunter: Deathwing
+createdAt: 1797360106444
