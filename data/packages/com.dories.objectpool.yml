@@ -1,0 +1,18 @@
+name: com.dories.objectpool
+aliases: []
+displayName: 'Dories ObjectPool'
+description: '对象池：纯 C# 对象复用 UnityEngine.Pool，GameObject 预制体池按 key 管理，支持预热、空闲释放、防重复回收与场景切换清理，可接入 Dories YooAssetSystem。'
+repoUrl: 'https://github.com/13516093038/dories-objectpool'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:README.md'
+createdAt: 1797390097561
