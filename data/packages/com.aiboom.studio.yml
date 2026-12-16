@@ -1,0 +1,26 @@
+name: com.aiboom.studio
+aliases: []
+displayName: aiboom AI Studio
+description: >-
+  Free Unity Editor integration for aiboom AI Studio (58 live MCP models) —
+  generate 2D textures, icons, portraits (Nano Banana 3, Seedream 5.5, FLUX
+  3.1), Suno V6 soundtracks, and Kling 4.5 / HappyWan / Vivix W1.2 video
+  cutscenes directly into your Unity Assets folder via https://aiboom.ai/mcp.
+repoUrl: https://github.com/tenlyra-ai/aiboom-unity-sdk
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - 2d
+  - ai
+  - audio
+  - editor-enhancement
+  - utilities
+hunter: tenlyra-ai
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797429544151
