@@ -1,0 +1,20 @@
+name: com.mekin.arcore
+aliases: []
+displayName: Mekin Plugin for ARCore
+description: A zero-dependency plugin for Google ARCore, without AR Foundation or XR Subsystems
+repoUrl: https://github.com/mekin-industries-two-thousand/arcore-unity
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: https://mekin.net/images/mekin-helmet-stacked-on-dark.png
+topics:
+  - ar-and-vr
+  - code-generation
+  - mobile
+hunter: tdmowrer
+gitTagPrefix: v
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797454680974
