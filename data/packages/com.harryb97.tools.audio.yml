@@ -1,0 +1,21 @@
+name: com.harryb97.tools.audio
+aliases: []
+displayName: 'HarryTools Audio'
+description: 'Sistema de audio con catálogo de assets, reproducción por bus con pooling, música con transiciones, diálogos con voces y efectos, y código generado para acceder a los sonidos.'
+repoUrl: 'https://github.com/HarryB977/HarryTools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - audio
+hunter: HarryB977
+gitTagPrefix: 'audio/'
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:Packages/com.harryb97.tools.audio/README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1797428662000
