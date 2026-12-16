@@ -1,0 +1,18 @@
+name: com.dories.event
+aliases: []
+displayName: 'Dories Event'
+description: '全局类型化事件总线：发布方与订阅方只约定事件类型（GameEvent 子类），支持立即派发、下一帧派发与可选的事件实例池。不依赖第三方库。'
+repoUrl: 'https://github.com/13516093038/dories-event'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:README.md'
+createdAt: 1797390097472
