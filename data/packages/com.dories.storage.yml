@@ -1,0 +1,18 @@
+name: com.dories.storage
+aliases: []
+displayName: 'Dories Storage'
+description: '本地键值存储：多文件（存档槽）、内存缓存 + 合并落盘、原子写、备份与损坏恢复、压缩与加密。存储介质、序列化、数据变换均可替换。'
+repoUrl: 'https://github.com/13516093038/dories-storage'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - data-management
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:README.md'
+createdAt: 1797390097618
