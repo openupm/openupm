@@ -1,0 +1,18 @@
+name: com.dories.yooassetsystem
+aliases: []
+displayName: 'Dories YooAssetSystem'
+description: '基于 YooAsset 的热更补丁与资源加载运行时模块，支持多 PlayMode、编辑器检视器与示例。'
+repoUrl: 'https://github.com/13516093038/dories-yooassetsystem'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - asset-management
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'split/yooassetsystem:README.md'
+createdAt: 1797390097646
