@@ -1,0 +1,18 @@
+name: com.dories.gameframework
+aliases: []
+displayName: 'Dories GameFramework'
+description: '游戏入口、UI 面板调度与平台安全区适配。UI 异步依赖 UniTask，资源加载适配依赖 Dories YooAssetSystem。'
+repoUrl: 'https://github.com/13516093038/dories-framework'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:README.md'
+createdAt: 1797390097503
