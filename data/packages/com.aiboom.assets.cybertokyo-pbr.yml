@@ -1,0 +1,26 @@
+name: com.aiboom.assets.cybertokyo-pbr
+aliases: []
+displayName: Cyber-Tokyo 2K PBR Materials (50 CC0)
+description: >-
+  50 seamless tileable 2K Cyber-Tokyo Rain & Neon PBR materials (150 lossless
+  PNG maps: Albedo, Normal, Roughness) with a 1-click URP/HDRP/Built-In
+  Material Builder for Unity 6 & Unity 2021.3+. Free CC0 Public Domain pack
+  by aiboom.ai.
+repoUrl: https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: CC0-1.0
+licenseName: Creative Commons Zero v1.0 Universal
+image: https://raw.githubusercontent.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/main/cover_1920x1080.png
+topics:
+  - painting
+  - modeling
+  - level-design
+  - editor-enhancement
+  - utilities
+hunter: tenlyra-ai
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797455247818
