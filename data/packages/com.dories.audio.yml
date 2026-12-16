@@ -1,0 +1,18 @@
+name: com.dories.audio
+aliases: []
+displayName: 'Dories Audio'
+description: '音效框架：背景音乐淡入淡出切换、音效 AudioSource 复用与并发上限、按（包名, 地址）缓存 AudioClip 并空闲释放、分通道音量与静音，可接入 Dories YooAssetSystem。'
+repoUrl: 'https://github.com/13516093038/dories-audio'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - audio
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'main:README.md'
+createdAt: 1797390097442
