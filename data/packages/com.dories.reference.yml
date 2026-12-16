@@ -1,0 +1,18 @@
+name: com.dories.reference
+aliases: []
+displayName: 'Dories Reference'
+description: 'Dories reference and pooling utilities.'
+repoUrl: 'https://github.com/13516093038/dories-reference'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: '13516093038'
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+image: null
+readme: 'split/reference:README.md'
+createdAt: 1797390097589
