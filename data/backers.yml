@@ -1,20 +1,22 @@
 items:
   - name: Vatsal Ambastha
     githubUser: adrenak
-    expires: 2026-06-30
+    expires: 2026-08-31
   - name: Mike Wuetherick
     githubUser: gekidoslair
+    expires: 2026-11-30
   - name: Andreas Atteneder
     githubUser: atteneder
   - name: 僵尸浩
     githubUser: zombieyang
+    expires: 2024-04-30
   - name: ComradeVanti
     githubUser: ComradeVanti
   - name: Pavel "am1goo" Shestakov
     githubUser: am1goo
+    expires: 2024-08-06
   - name: Koji Hasegawa
     githubUser: nowsprinting
-    expires: 2024-02-01
   - name: BOBBO-NET
     githubUser: BOBBO-NET
     expires: 2023-08-31
@@ -26,7 +28,7 @@ items:
     expires: 2020-09-01
   - name: Gleb Skibitsky
     githubUser: skibitsky
-    expires: 2021-01-05
+    expires: 2026-12-31
   - name: Alex Sh
     githubUser: Hermesiss
     expires: 2022-03-31
@@ -44,4 +46,13 @@ items:
     expires: 2022-04-30
   - name: Dima Dukhnich
     githubUser: dimmduh
-    expires: 2022-02-31
+    expires: 2022-02-28
+  - name: Paul
+    githubUser: runette
+    expires: 2025-04-30
+  - name: Christophe Sauveur
+    githubUser: chsxf
+  - name: Ilia Petrov-Komotskii
+    githubUser: ManeFunction
+  - name: Wei-Fan Chen
+    githubUser: taco-chen
