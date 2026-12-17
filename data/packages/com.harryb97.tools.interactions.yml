@@ -1,0 +1,21 @@
+name: com.harryb97.tools.interactions
+aliases: []
+displayName: 'HarryTools Interactions'
+description: 'Base genérica de interacciones: interactuador, interactuado e interacciones por tipo, con foco, textos para la UI y respuestas configurables desde el inspector. La detección la pone cada controlador.'
+repoUrl: 'https://github.com/HarryB977/HarryTools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - frameworks
+hunter: HarryB977
+gitTagPrefix: 'interactions/'
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:Packages/com.harryb97.tools.interactions/README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1797514315565
