@@ -1,0 +1,26 @@
+name: com.aiboom.assets.anime-skyboxes
+aliases: []
+displayName: Stylized Anime Skyboxes & Cloud Domes (20 2K CC0)
+description: >-
+  20 Makoto Shinkai-style 2K (2048x1024) 360-degree equirectangular anime
+  skyboxes and cloud domes (seam-blended lossless PNG & WebP) with a 1-click
+  Unity Skybox/Panoramic Material Builder for Built-In, URP & HDRP. Free CC0
+  Public Domain pack by aiboom.ai.
+repoUrl: https://github.com/tenlyra-ai/aiboom-anime-skyboxes-2k-cc0
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: CC0-1.0
+licenseName: Creative Commons Zero v1.0 Universal
+image: https://raw.githubusercontent.com/tenlyra-ai/aiboom-anime-skyboxes-2k-cc0/main/cover_1920x1080.png
+topics:
+  - level-design
+  - painting
+  - terrain
+  - editor-enhancement
+  - utilities
+hunter: tenlyra-ai
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797465662195
