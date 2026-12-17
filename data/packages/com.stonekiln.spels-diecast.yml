@@ -19,3 +19,5 @@ gitTagIgnore: ''
 minVersion: 1.0.0
 readme: main:Packages/com.stonekiln.spels-diecast/README.md
 createdAt: 1796882853092
+image: https://raw.githubusercontent.com/stonekiln/SPELs-DIecast/main/branding/cover.png
+imageFit: contain
