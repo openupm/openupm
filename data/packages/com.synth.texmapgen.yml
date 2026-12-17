@@ -1,0 +1,23 @@
+name: com.synth.texmapgen
+aliases: []
+displayName: Synth Texture Map Generator
+description: >-
+  Generate normal, smoothness/roughness, occlusion and metallic maps from a
+  single texture inside the Unity Editor, with a live lit preview. Works with
+  URP 2D and 3D.
+repoUrl: https://github.com/ibrahiimbas/synth-texture-map-generator
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://github.com/ibrahiimbas/synth-texture-map-generator/raw/main/Documentation~/synth-logo.png
+topics:
+  - editor-enhancement
+  - utilities
+hunter: ibrahiimbas
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797494790900
