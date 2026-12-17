@@ -1,0 +1,26 @@
+name: com.aiboom.assets.anime-cel-textures
+aliases: []
+displayName: Anime Cel 2K Hand-Painted Textures (40 CC0)
+description: >-
+  40 seamless tileable 2K hand-painted stylized Anime RPG PBR/Cel textures
+  (120 lossless PNG maps: Albedo, Normal, Roughness) across 8 cohesive biomes
+  with a 1-click URP/HDRP/Built-In Material Builder for Unity 6 & Unity
+  2021.3+. Free CC0 Public Domain pack by aiboom.ai.
+repoUrl: https://github.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: CC0-1.0
+licenseName: Creative Commons Zero v1.0 Universal
+image: https://raw.githubusercontent.com/tenlyra-ai/aiboom-anime-cel-textures-2k-cc0/main/cover_1920x1080.png
+topics:
+  - painting
+  - modeling
+  - level-design
+  - editor-enhancement
+  - utilities
+hunter: tenlyra-ai
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797465663195
