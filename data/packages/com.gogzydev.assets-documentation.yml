@@ -1,0 +1,22 @@
+name: com.gogzydev.assets-documentation
+aliases: []
+displayName: Assets Documentation
+description: >-
+  Write Markdown documentation for assets, folders, scenes and prefabs, and the
+  objects inside them, and read it in the editor where the asset is. Optionally
+  export it as pages for a documentation site.
+repoUrl: https://github.com/GogzyDev/assets-documentation-for-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - integration
+  - utilities
+hunter: GogzyDev
+gitTagPrefix: ''
+gitTagIgnore: ^v
+minVersion: ''
+readme: main:README.md
+createdAt: 1797590620414
