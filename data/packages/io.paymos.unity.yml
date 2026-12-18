@@ -1,0 +1,23 @@
+name: io.paymos.unity
+aliases: []
+displayName: Paymos Crypto Payments
+description: >-
+  Zero-dependency Unity UPM C# SDK for Paymos crypto payments supporting 4
+  stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 networks,
+  with canonical HMAC-SHA256 signing and offline webhook verification.
+repoUrl: https://github.com/Paymos-labs/unity-paymos
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - integration
+  - network
+  - services
+hunter: paymos-dev
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797622999062
