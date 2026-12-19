@@ -363,3 +363,6 @@ scopes:
 
 # Replaced by tools.doji.tokenizers; the upstream repository is archived
 - com.doji.sentencepiece
+
+# Delisted at the request of the VRCFury package owner
+- ^com.vrcfury
