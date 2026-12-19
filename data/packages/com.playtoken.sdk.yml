@@ -1,0 +1,22 @@
+name: com.playtoken.sdk
+aliases: []
+displayName: 'PlayToken SDK'
+description: 'Send the gameplay events you choose from your Unity game to PlayToken, read the player''s rewards and spend points. Engine-free core, no device identifiers, never throws into your game.'
+repoUrl: 'https://github.com/playtokenorg/playtoken-unity-sdk'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - services
+  - integration
+hunter: adminplaytoken
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.5.0'
+image: ''
+readme: 'main:README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1797534254666
