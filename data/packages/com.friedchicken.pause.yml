@@ -1,0 +1,21 @@
+name: com.friedchicken.pause
+aliases: []
+displayName: Fried Chicken - Pause
+description: >-
+  Stackable pause: menus, dialogues and cutscenes can pause at the same time,
+  and the game only resumes when all of them are done.
+repoUrl: https://github.com/Fabio-Fernando-Dev/fried-chicken-unity
+trackingMode: githubRelease
+githubReleaseAssetName: com.friedchicken.pause-
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - utilities
+hunter: Fabio-Fernando-Dev
+gitTagPrefix: com.friedchicken.pause/
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.friedchicken.pause/README.md
+createdAt: 1797716376768
