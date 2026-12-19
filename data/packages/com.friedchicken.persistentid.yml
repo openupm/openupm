@@ -1,0 +1,21 @@
+name: com.friedchicken.persistentid
+aliases: []
+displayName: Fried Chicken - Persistent ID
+description: >-
+  Gives GameObjects a unique ID that stays the same between sessions, and finds
+  them by it.
+repoUrl: https://github.com/Fabio-Fernando-Dev/fried-chicken-unity
+trackingMode: githubRelease
+githubReleaseAssetName: com.friedchicken.persistentid-
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - utilities
+hunter: Fabio-Fernando-Dev
+gitTagPrefix: com.friedchicken.persistentid/
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.friedchicken.persistentid/README.md
+createdAt: 1797698439830
