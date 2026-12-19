@@ -1,0 +1,24 @@
+name: com.papanov.humagen
+aliases: []
+displayName: Humagen
+description: >-
+  Runtime character generator for Unity 6: measured bodies, a 60-parameter face,
+  hairstyles and fitted layered clothing, with an Edit Mode window, Humanoid
+  avatars, prefab and FBX export and a demo studio. Built-in and Universal Render
+  Pipelines. Dual-licensed: free for open-source projects under GPL-3.0-only
+  with an additional permission; closed-source games need a commercial license.
+repoUrl: https://github.com/kirill01212/humagen
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: GPL-3.0-only
+licenseName: GNU General Public License v3.0 only
+image: https://raw.githubusercontent.com/kirill01212/humagen/main/Documentation~/images/lineup.jpg
+topics:
+  - procedural-generation
+  - modeling
+hunter: kirill01212
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797685686292
