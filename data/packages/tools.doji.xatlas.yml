@@ -1,0 +1,23 @@
+name: tools.doji.xatlas
+aliases: []
+displayName: xAtlas
+description: >-
+  Generates UV atlases for triangle meshes at runtime and in the Editor. A Burst
+  port of xAtlas.
+repoUrl: https://github.com/julienkay/tools.doji.xatlas
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/julienkay/tools.doji.xatlas/v0.1.0/docs/images/unwrap.webp
+topics:
+  - modeling
+  - procedural-generation
+  - utilities
+hunter: julienkay
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797788240661
