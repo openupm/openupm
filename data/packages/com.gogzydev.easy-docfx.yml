@@ -17,5 +17,5 @@ hunter: GogzyDev
 gitTagPrefix: ''
 gitTagIgnore: ^v
 minVersion: ''
-readme: upm:README.md
+readme: main:README.md
 createdAt: 1797270140269
