@@ -1,0 +1,21 @@
+name: com.poyeshsoftware.turn-window
+aliases: []
+displayName: Turn Window
+description: Bounded replay history with stable checkpoint IDs, branch detection and allocation-free navigation.
+repoUrl: https://github.com/poyeshsoftware/turn-window
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+hunter: poyeshsoftware
+gitTagPrefix: v
+gitTagIgnore: ''
+minVersion: ''
+image: ''
+readme: 'main:README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1797895882940
