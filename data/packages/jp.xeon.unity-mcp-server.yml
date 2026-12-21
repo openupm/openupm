@@ -1,0 +1,22 @@
+name: jp.xeon.unity-mcp-server
+aliases: []
+displayName: Unity MCP Server
+description: >-
+  MCP server running inside the Unity Editor, with no external runtime. Lets AI
+  agents edit scenes and prefabs, compile, run tests and drive Play Mode.
+repoUrl: https://github.com/AraiYuhki/UnityMcpServer
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: null
+licenseName: MIT OR Apache-2.0
+topics:
+  - ai
+  - editor-enhancement
+  - testing
+hunter: AraiYuhki
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '3.1.0'
+image: ''
+readme: master:README.md
+createdAt: 1797861273000
