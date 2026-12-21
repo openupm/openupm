@@ -1,0 +1,20 @@
+name: com.kekchpek.localization
+aliases: []
+displayName: Localization
+description: >-
+  Addressable string tables and TextMesh Pro font variants with DragonData
+  bindings.
+repoUrl: https://github.com/kekchpek/Localization
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - localization
+hunter: kekchpek
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797870908495
