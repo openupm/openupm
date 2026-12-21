@@ -1,0 +1,23 @@
+name: com.ndvisibility.metrics
+aliases: []
+displayName: NDVisibility Custom Metrics
+description: >-
+  Official Unity SDK for sending batched, idempotent custom gameplay and funnel
+  metrics to NDVisibility (https://www.ndvisibility.com).
+repoUrl: https://github.com/ndvisibility/ndvisibility-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://www.ndvisibility.com/og-default.png
+topics:
+  - data-management
+  - network
+  - services
+  - utilities
+hunter: reuse898
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1797815273521
