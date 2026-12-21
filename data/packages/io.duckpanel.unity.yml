@@ -1,0 +1,23 @@
+name: io.duckpanel.unity
+aliases: []
+displayName: Duckpanel
+description: >-
+  Official Unity SDK for duckpanel (https://duckpanel.io): product analytics
+  and error reporting. Events are batched, saved offline and sent to duckpanel.
+repoUrl: https://github.com/duckpanel/duckpanel-dotnet
+trackingMode: githubRelease
+githubReleaseAssetName: io.duckpanel.unity-
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://duckpanel.io/og.png
+topics:
+  - data-management
+  - debugging-and-logging
+  - services
+hunter: aalnussairi
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:unity/io.duckpanel.unity/README.md
+createdAt: 1797868008183
