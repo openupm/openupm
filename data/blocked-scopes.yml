@@ -366,3 +366,9 @@ scopes:
 
 # Delisted at the request of the VRCFury package owner
 - ^com.vrcfury
+
+# Delisted and unpublished at the request of the package owner; replaced by com.base.core / com.base.adzative
+- com.zen.core
+- com.zen.data
+- com.zen.ads
+- com.zen.plugins.adzative
