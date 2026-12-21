@@ -5,8 +5,8 @@ description: EroLabs platform integration for Balancy.
 repoUrl: https://github.com/balancy-liveops/plugin_cpp_unity_erolabs
 trackingMode: git
 parentRepoUrl: null
-licenseSpdxId: 'MIT'
-licenseName: MIT
+licenseSpdxId: MIT
+licenseName: MIT License
 image: ''
 topics:
   - asset-management
