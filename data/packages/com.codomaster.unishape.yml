@@ -1,0 +1,22 @@
+name: com.codomaster.unishape
+aliases: []
+displayName: Unishape
+description: >-
+  Vector graphics and 3D primitives for Unity 6.7 and later in URP and HDRP.
+  Draw with components or instanced commands and reuse paths across frames.
+repoUrl: https://github.com/KurbanismailovZaur/Unishape
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://raw.githubusercontent.com/KurbanismailovZaur/Unishape/main/Documentation~/images/Cover.png
+imageFit: contain
+topics:
+  - 2d
+  - procedural-generation
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: main:README.md
+createdAt: 1797982260000
