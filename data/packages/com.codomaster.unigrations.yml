@@ -1,0 +1,21 @@
+name: com.codomaster.unigrations
+aliases: []
+displayName: Unigrations
+description: >-
+  Versioned JSON saves for Unity 6.7 and later. Generate direct migration calls
+  at compile time with Roslyn and System.Text.Json.
+repoUrl: https://github.com/KurbanismailovZaur/Unigrations
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - code-generation
+  - data-management
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1797907736900
