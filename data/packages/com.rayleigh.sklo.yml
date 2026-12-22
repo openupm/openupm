@@ -1,0 +1,22 @@
+name: com.rayleigh.sklo
+aliases: []
+displayName: Sklo
+description: >-
+  A lightweight UI framework for Unity that simplifies screen composition
+  and transitions between them.
+repoUrl: https://github.com/s-rayleigh/Sklo
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - frameworks
+  - gui
+hunter: s-rayleigh
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 0.4.0
+readme: main:README.md
+createdAt: 1797953129264
+githubReleaseAssetName: com.rayleigh.sklo-
