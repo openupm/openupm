@@ -1,0 +1,20 @@
+name: com.codomaster.uniwindows
+aliases: []
+displayName: Uniwindows
+description: >-
+  A window stack for Unity Canvas UI with automatic focus, animated transitions,
+  caching and optional Addressables loading. Built on UniTask.
+repoUrl: https://github.com/KurbanismailovZaur/Uniwindows
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - gui
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1797904613000
