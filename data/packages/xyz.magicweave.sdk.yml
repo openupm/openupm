@@ -2,14 +2,13 @@ name: xyz.magicweave.sdk
 aliases: []
 displayName: Magicweave
 description: >-
-  Game backend for Unity — wallets, currencies, inventory, shop, leaderboards,
-  spin wheels and realtime. Offline-safe writes, environment switching from the
-  inspector, no plumbing to write.
-repoUrl: https://github.com/FortuneCasablancas/magicweave-sdks
+  Game backend for Unity: sign-in, wallet, stats, items, shops, leaderboards,
+  saves, rooms and realtime.
+repoUrl: https://github.com/FortuneCasablancas/magicweave-unity
 trackingMode: git
 parentRepoUrl: null
-licenseSpdxId: MIT
-licenseName: MIT License
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
 image: ''
 topics:
 - data-management
@@ -17,8 +16,8 @@ topics:
 - network
 - services
 hunter: rahulnema0411
-gitTagPrefix: unity-v
+gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
-readme: main:unity/README.md
+minVersion: 2.3.0
+readme: main:README.md
 createdAt: 1787317290261
