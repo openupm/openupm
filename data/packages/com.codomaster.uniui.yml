@@ -1,0 +1,21 @@
+name: com.codomaster.uniui
+aliases: []
+displayName: Uniui
+description: >-
+  Procedural shapes and gradients for Unity uGUI. Draw rounded panels,
+  outlines and soft edges, with shape-aware raycasts and shared materials.
+repoUrl: https://github.com/KurbanismailovZaur/Uniui
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://raw.githubusercontent.com/KurbanismailovZaur/Uniui/master/Documentation~/Images/Uniui.png
+imageFit: contain
+topics:
+  - gui
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: master:README.md
+createdAt: 1797906224000
