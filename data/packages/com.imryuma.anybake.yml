@@ -6,8 +6,9 @@ displayName: AnyBake
 description: >-
   Open-source GPU lightmap baker. Runs on any GPU with compute shader support
   (NVIDIA, AMD, Intel), with hardware ray tracing where available.
+  A runtime exception lets any game ship its runtime files and baked data.
 licenseSpdxId: GPL-3.0-only
-licenseName: GNU General Public License v3.0 only, with a runtime exception
+licenseName: GNU General Public License v3.0 only
 topics:
   - level-design
   - editor-enhancement
