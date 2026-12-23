@@ -1,0 +1,23 @@
+name: com.raptor2012.crew
+aliases: []
+displayName: Crew
+description: >-
+  Unity MCP server for running several AI agents in one Unity Editor at once.
+  Shows who is editing what, stops agents overwriting each other, and keeps
+  changes made in Play Mode when you press Stop.
+repoUrl: https://github.com/Raptor2012/crew-for-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://github.com/Raptor2012/crew-for-unity/raw/main/docs/brand/social.png
+topics:
+  - ai
+  - code-generation
+  - editor-enhancement
+hunter: Raptor2012
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798016069000
