@@ -1,0 +1,27 @@
+name: com.ivanmurzak.unity.mcp.assetlibrary
+aliases: []
+displayName: AI Asset Library
+description: >-
+  MCP Tools for Unity's Asset Library - find, inspect, preview and import
+  ready-made assets with AI. Search the assets you own and free Asset Store
+  assets, and bring a single 3D model, sprite, texture or sound into the
+  project.
+repoUrl: https://github.com/IvanMurzak/Unity-MCP
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.ivanmurzak.unity.mcp.assetlibrary-'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://github.com/IvanMurzak/Unity-MCP/raw/main/extensions/AssetLibrary/docs/promo/promo-assetlibrary.png
+topics:
+  - ai
+  - asset-management
+  - editor-enhancement
+  - integration
+hunter: IvanMurzak
+gitTagPrefix: 'com.ivanmurzak.unity.mcp.assetlibrary/'
+gitTagIgnore: ''
+minVersion: '0.1.0'
+readme: main:extensions/AssetLibrary/README.md
+createdAt: 1797991846949
