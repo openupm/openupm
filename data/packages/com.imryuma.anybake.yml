@@ -1,0 +1,20 @@
+name: com.imryuma.anybake
+aliases: []
+trackingMode: git
+repoUrl: 'https://github.com/ImRyuma/AnyBake'
+displayName: AnyBake
+description: >-
+  Open-source GPU lightmap baker. Runs on any GPU with compute shader support
+  (NVIDIA, AMD, Intel), with hardware ray tracing where available.
+licenseSpdxId: GPL-3.0-only
+licenseName: GNU General Public License v3.0 only, with a runtime exception
+topics:
+  - level-design
+  - editor-enhancement
+hunter: ImRyuma
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.5.0-beta.1'
+image: 'https://raw.githubusercontent.com/ImRyuma/AnyBake/main/Docs~/compare.jpg'
+readme: 'main:README.md'
+createdAt: 1798041515511
