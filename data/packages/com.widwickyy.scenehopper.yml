@@ -1,11 +1,13 @@
-name: com.widwickyy.sceneswitcher
-aliases: []
-displayName: Scene Switcher
+name: com.widwickyy.scenehopper
+aliases:
+  - com.widwickyy.sceneswitcher
+displayName: Scene Hopper
 description: >-
-  A powerful editor tool for quick scene switching in Unity. Features include
-  dropdown selection, favorites, recent scenes, keyboard shortcuts, and Scene
-  View toolbar integration.
-repoUrl: https://github.com/widwickyy/UnityPackage-Scene-Switcher
+  Switch scenes quickly in the Unity Editor and load them from game scripts.
+  Features include dropdown selection, favorites, recent scenes, keyboard
+  shortcuts, Scene View toolbar integration, and a runtime SceneLoader with
+  generated scene names.
+repoUrl: https://github.com/widwickyy/Scene-Hopper-Unity
 trackingMode: git
 parentRepoUrl: null
 licenseSpdxId: MIT
@@ -17,6 +19,6 @@ topics:
 hunter: widwickyy
 gitTagPrefix: ''
 gitTagIgnore: ''
-minVersion: ''
+minVersion: '2.0.0'
 readme: main:README.md
 createdAt: 1777344283729
