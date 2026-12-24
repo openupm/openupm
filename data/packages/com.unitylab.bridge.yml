@@ -1,0 +1,23 @@
+name: com.unitylab.bridge
+aliases: []
+displayName: UnityLab
+description: >-
+  Free, open-source MCP server and instant live Hot Reload for Unity — built for
+  AI coding agents (Claude Code, Codex, Gemini, Cursor).
+repoUrl: https://github.com/ngdinhanh/UnityLab
+trackingMode: git
+packagePath: unity-package
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: 'https://raw.githubusercontent.com/ngdinhanh/UnityLab/main/docs/assets/hero-banner.jpg'
+topics:
+  - ai
+  - code-generation
+  - editor-enhancement
+hunter: ngdinhanh
+gitTagPrefix: v
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798092039363
