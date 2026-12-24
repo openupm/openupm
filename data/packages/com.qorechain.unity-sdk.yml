@@ -1,0 +1,22 @@
+name: com.qorechain.unity-sdk
+aliases: []
+trackingMode: git
+repoUrl: 'https://github.com/qorechain/qore-unity-sdk'
+displayName: QoreChain SDK for Unity
+description: >-
+  Read QoreChain state, connect player wallets (QoreX, MetaMask), sign and send
+  EVM transactions, and work with ERC-721 and ERC-1155 game items. Native QOR
+  transactions with hybrid post-quantum signatures (ML-DSA-87); the native
+  library ships for macOS on Apple silicon only.
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+topics:
+  - integration
+  - network
+  - services
+hunter: liviuepure
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.1.0'
+readme: 'main:README.md'
+createdAt: 1798076898834
