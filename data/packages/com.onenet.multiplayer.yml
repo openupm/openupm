@@ -1,0 +1,23 @@
+name: com.onenet.multiplayer
+aliases: []
+displayName: OneNet Multiplayer
+description: >-
+  One multiplayer API for Unity on any backend: Photon Fusion 2, Netcode for
+  GameObjects or offline. Sessions, matchmaking, players, sync, events, voice,
+  UI kit and testing tools with zero manual setup.
+repoUrl: https://github.com/sahbadal/onenet-multiplayer-sdk
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - frameworks
+  - integration
+  - network
+hunter: sahbadal
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:Packages/com.onenet.multiplayer/README.md
+createdAt: 1798103083250
