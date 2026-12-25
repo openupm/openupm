@@ -1,0 +1,19 @@
+name: com.ningfeng.mixedspace
+aliases: []
+displayName: MixedSpace SDK
+description: Visual positioning SDK for Unity with cloud and on-device localization, map management, and pose fusion.
+repoUrl: https://github.com/MixedSpace/MixedSpaceSDK
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: null
+topics:
+  - ar-and-vr
+  - mobile
+hunter: MixedSpace
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '2.0.3'
+readme: 'main:README.md'
+createdAt: 1798184175681
