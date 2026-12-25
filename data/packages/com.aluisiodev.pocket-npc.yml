@@ -1,0 +1,23 @@
+name: com.aluisiodev.pocket-npc
+aliases: []
+displayName: Pocket NPC
+description: >-
+  Open-source AI for game characters that understand what the player types.
+  Already trained on 21,000 open phrases in English and Brazilian Portuguese,
+  slang included. Your character answers with lines you wrote. Offline: no
+  generative AI, no server, no key.
+repoUrl: https://github.com/aluisiodev/pocket-npc
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/aluisiodev/pocket-npc/main/Documentation~/cover.png
+topics:
+  - ai
+hunter: aluisiodev
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798231053416
