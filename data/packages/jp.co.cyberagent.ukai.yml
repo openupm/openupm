@@ -8,7 +8,7 @@ parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License
 image: >-
-  https://github.com/CyberAgentGameEntertainment/ukai/blob/main/Documentation~/LogoImages/ukai_logo_fix_a_color.svg
+  https://raw.githubusercontent.com/CyberAgentGameEntertainment/ukai/refs/heads/main/Documentation%7E/LogoImages/ukai_logo_fix_a_color.svg
 topics:
   - debugging-and-logging
   - frameworks
