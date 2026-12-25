@@ -11,7 +11,7 @@ topics:
   - mobile
 gitTagPrefix: mixedspaceharmony/
 gitTagIgnore: ''
-minVersion: '2.0.0'
+minVersion: '2.0.3'
 trackingMode: git
 image: null
 readme: 'main:README.md'
