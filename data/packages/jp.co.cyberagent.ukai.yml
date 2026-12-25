@@ -1,0 +1,21 @@
+name: jp.co.cyberagent.ukai
+aliases: []
+displayName: Ukai
+description: Capture and replay framework for games made with Unity
+repoUrl: https://github.com/CyberAgentGameEntertainment/ukai
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: >-
+  https://raw.githubusercontent.com/CyberAgentGameEntertainment/ukai/refs/heads/main/Documentation%7E/LogoImages/ukai_logo_fix_a_color.svg
+topics:
+  - debugging-and-logging
+  - frameworks
+  - testing
+hunter: nowsprinting
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798200802786
