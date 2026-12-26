@@ -1,0 +1,19 @@
+name: com.yank.avatartoolbox
+aliases: []
+displayName: Yan-K Avatar Toolbox
+description: Unity editor tools for VRChat avatars. Pose avatars, convert materials and bone physics, edit blendshapes and materials.
+repoUrl: https://github.com/Yan-K/Unity-AvatarToolbox
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - editor-enhancement
+  - animation
+hunter: Yan-K
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '2.1.0'
+readme: main:README.md
+createdAt: 1798267338000
