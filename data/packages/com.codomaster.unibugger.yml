@@ -1,0 +1,21 @@
+name: com.codomaster.unibugger
+aliases: []
+displayName: Unibugger
+description: >-
+  A UI Toolkit console and cheat panel for Unity. Inspect runtime logs, see
+  error alerts and run the same controls on a device and in the Editor.
+repoUrl: https://github.com/KurbanismailovZaur/Unibugger
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - debugging-and-logging
+  - editor-enhancement
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: main:README.md
+createdAt: 1798246942383
