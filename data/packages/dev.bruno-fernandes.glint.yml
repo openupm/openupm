@@ -1,0 +1,22 @@
+name: dev.bruno-fernandes.glint
+aliases: []
+displayName: Glint Motion
+description: >-
+  Deterministic motion for UI Toolkit: tweens, CSS-style keyframes, transitions,
+  sequences and staggers on a clock you can pause, scrub or step
+repoUrl: 'https://github.com/brunocpf/glint'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - animation
+  - gui
+hunter: brunocpf
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+trackingMode: git
+image: >-
+  https://github.com/brunocpf/glint/raw/main/docs/media/social-preview.png
+readme: 'main:README.md'
+createdAt: 1798324093212
