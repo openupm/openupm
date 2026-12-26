@@ -1,0 +1,22 @@
+name: com.lofnyy.swarmpatch
+aliases: []
+displayName: SwarmPatch
+description: >-
+  Self-update library for desktop builds. Players download signed delta updates
+  from each other, with your own server as the fallback.
+repoUrl: https://github.com/lofnyy/swarmpatch
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - network
+  - utilities
+hunter: lofnyy
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.3.0'
+readme: main:README.md
+trackingMode: githubRelease
+githubReleaseAssetName: swarmpatch-unity-
+createdAt: 1798321607000
