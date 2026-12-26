@@ -40,6 +40,11 @@ OpenUPM is composed of two main service areas:
 
 Learn more in the [OpenUPM documentation](https://openupm.com/docs/).
 
+## Start here
+
+- **Use a package:** Find a package on [openupm.com](https://openupm.com/), then follow [Getting Started](https://openupm.com/docs/getting-started) to install and use it.
+- **Share a package:** Follow [Adding UPM Package](https://openupm.com/docs/adding-upm-package) to make, submit, and share your package.
+
 ## Repository role
 
 This repository contains the curated OpenUPM package data and owns the CI gate
