@@ -1,0 +1,19 @@
+name: com.saesentsessis.uvjson
+aliases: []
+displayName: Unity Validator for JSON
+description: Burst Compiled, Unity-native JSON validator with custom, compact validation format. Supports both UTF-8 and UTF-16 validation paths. Schemas come from compact .uvjsonschema files or from your C# classes.
+repoUrl: https://github.com/Saesentsessis/uvjson
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - data-management
+hunter: Saesentsessis
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 0.1.0
+readme: main:uvjson/Assets/root/README.md
+trackingMode: githubRelease
+githubReleaseAssetName: com.saesentsessis.uvjson-
+createdAt: 1798317334797
