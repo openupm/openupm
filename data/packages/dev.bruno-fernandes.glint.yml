@@ -1,4 +1,5 @@
 name: dev.bruno-fernandes.glint
+aliases: []
 displayName: Glint Motion
 description: >-
   Deterministic motion for UI Toolkit: tweens, CSS-style keyframes, transitions,
