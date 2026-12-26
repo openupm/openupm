@@ -1,0 +1,23 @@
+name: com.gladekit.mcp-bridge
+aliases: []
+displayName: GladeKit MCP Bridge
+description: >-
+  Connects Claude Code, Cursor, VS Code, Windsurf and other MCP clients to the
+  Unity Editor, with 275 tools for scenes, scripts, physics, UI, animation and
+  builds.
+repoUrl: https://github.com/Glade-tool/glade-mcp
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - code-generation
+  - editor-enhancement
+hunter: danielfang7
+gitTagPrefix: ''
+gitTagIgnore: '^godot-'
+minVersion: '0.7.25'
+readme: main:README.md
+createdAt: 1798273922000
