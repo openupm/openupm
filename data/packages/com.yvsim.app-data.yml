@@ -1,0 +1,16 @@
+name: "com.yvsim.app-data"
+displayName: "App Data"
+description: "跨场景管理 Unity 运行数据，支持按类型存取、重置、移除和 JSON 快照。"
+repoUrl: "https://github.com/liuyan7669/com.yvsim.app-data"
+licenseSpdxId: "MIT"
+licenseName: "MIT License"
+topics: ["data-management"]
+hunter: "liuyan7669"
+gitTagPrefix: "v"
+gitTagIgnore: ""
+minVersion: "1.0.0"
+trackingMode: "git"
+image: ""
+readme: "main:README.md"
+createdAt: 1798364223521
+aliases: []
