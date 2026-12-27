@@ -1,0 +1,22 @@
+name: com.codomaster.unifetch
+aliases: []
+displayName: Unifetch
+description: >-
+  Typed remote configuration for Unity. Set local defaults, plug in a remote
+  service, cache successful fetches and inspect overrides with optional
+  Unibugger controls.
+repoUrl: https://github.com/KurbanismailovZaur/Unifetch
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - services
+  - data-management
+hunter: KurbanismailovZaur
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: main:README.md
+createdAt: 1798381773933
