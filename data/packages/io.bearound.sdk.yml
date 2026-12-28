@@ -1,0 +1,19 @@
+name: io.bearound.sdk
+aliases: []
+displayName: BeAround SDK
+description: BeAround beacon detection for Unity on Android and iOS, backed by the native BeAround SDKs.
+repoUrl: 'https://github.com/Bearound/bearound-unity-sdk'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - mobile
+  - integration
+hunter: jottasystem
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.1.0'
+image: ''
+readme: 'main:README.md'
+createdAt: 1798484754756
