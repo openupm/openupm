@@ -1,0 +1,21 @@
+name: dev.ansekai.sdk
+aliases: []
+displayName: Ansekai
+description: >-
+  The Ansekai SDK for Unity: accounts and guests, the Realtime Database, cloud
+  saves, files, plugins, the cache and rooms.
+repoUrl: https://github.com/ansekaihq/Ansekai-Unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://ansekai.dev/share-image
+topics:
+  - network
+  - services
+hunter: wyrexdev
+gitTagPrefix: upm/
+gitTagIgnore: ''
+minVersion: 1.5.0
+readme: main:README.md
+createdAt: 1798453908139
