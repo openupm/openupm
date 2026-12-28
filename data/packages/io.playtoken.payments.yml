@@ -1,0 +1,19 @@
+name: io.playtoken.payments
+aliases: []
+displayName: PlayToken Payments
+description: Sell items in your game. Players pay in USDC from their own wallet.
+repoUrl: 'https://github.com/playtokenorg/playtoken-payments-unity'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - services
+  - integration
+hunter: adminplaytoken
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.2.0'
+image: ''
+readme: 'main:README.md'
+createdAt: 1798450053124
