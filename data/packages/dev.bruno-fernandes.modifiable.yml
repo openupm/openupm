@@ -1,0 +1,21 @@
+name: dev.bruno-fernandes.modifiable
+aliases: []
+displayName: Modifiable Property
+description: >-
+  Stats with modifiers, filters and bounds for RPG-style games. Plain-data core
+  with no dependencies, plus optional reactive properties built on R3
+repoUrl: 'https://github.com/brunocpf/modifiable-property'
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+topics:
+  - utilities
+  - frameworks
+hunter: brunocpf
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 0.6.0
+trackingMode: git
+image: null
+readme: 'main:README.md'
+createdAt: 1798481011638
