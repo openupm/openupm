@@ -372,3 +372,5 @@ scopes:
 - com.zen.data
 - com.zen.ads
 - com.zen.plugins.adzative
+# Delisted at the request of the package owner; the service it was built for is switched off
+- com.playtoken.sdk
