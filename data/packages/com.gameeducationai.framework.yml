@@ -1,0 +1,21 @@
+name: com.gameeducationai.framework
+aliases: []
+displayName: Game Education AI
+description: Extensible Unity SDK for adaptive educational games backed by an ASP.NET Core orchestration service.
+repoUrl: 'https://github.com/gabrielmsantos/GameEducationAI'
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+topics:
+  - ai
+  - frameworks
+  - integration
+gitTagPrefix: ''
+gitTagIgnore: '-master$'
+minVersion: '0.1.0'
+trackingMode: githubRelease
+githubReleaseAssetName: 'com.gameeducationai.framework-'
+image: ''
+imageFit: contain
+readme: 'main:README.md'
+hunter: gabrielmsantos
