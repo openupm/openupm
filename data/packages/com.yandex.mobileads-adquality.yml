@@ -1,0 +1,22 @@
+name: com.yandex.mobileads-adquality
+aliases: []
+displayName: Yandex Mobile Ads Ad Quality plugin for Unity
+description: >-
+  This package adds ad quality verification to Yandex Mobile Ads in Android and
+  iOS apps
+repoUrl: https://github.com/yandexmobile/yandex-ads-unity-plugin
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: https://s3.mds.yandex.net/users/stefjen/cover-hq.png
+topics:
+  - integration
+  - mobile
+  - services
+hunter: mobile-ads-github
+gitTagPrefix: adquality/
+gitTagIgnore: ''
+minVersion: ''
+readme: master:README.md
+createdAt: 1798452475961
