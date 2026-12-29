@@ -1,0 +1,24 @@
+name: ai.movoa.video
+aliases: []
+displayName: Movoa AI Video SDK
+description: >-
+  Unity C# OpenAPI 3.1 client and Editor studio window for generating
+  audio-native AI video cutscenes, architectural walkthroughs, and real-estate
+  listing tours with Movoa.
+repoUrl: 'https://github.com/abirhasan7636/movoa-unity-sdk'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ai
+  - video
+  - audio
+  - integration
+hunter: abirhasan7636
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.1.0'
+readme: 'main:README.md'
+createdAt: 1798559986077
