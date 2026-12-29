@@ -1,0 +1,19 @@
+name: com.yank.yasp
+aliases: []
+displayName: YASP
+description: Bone physics and constraints for Unity. Hair, skirts and tails swing, and objects follow others.
+repoUrl: https://github.com/Yan-K/Unity-YASP
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - physics
+  - animation
+hunter: Yan-K
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '0.2.0'
+readme: main:README.md
+createdAt: 1798505372000
