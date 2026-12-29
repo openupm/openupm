@@ -5,4 +5,20 @@ description: >-
   NVIDIA DLSS, AMD FSR, Frame Generation and Reflex for Unity 6 games, with an
   in-game menu. Version 2.x is for URP and adds ray tracing and path tracing,
   version 1.x is for the Built-in Render Pipeline. Windows x64, Direct3D 12.
-  NVIDIA
+  NVIDIA's DLSS files are included, are not open source and keep NVIDIA's
+  licence.
+repoUrl: 'https://github.com/ATG-Simulator/FrameBoost-Unity'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: LGPL-3.0-only
+licenseName: GNU Lesser General Public License v3.0 only
+image: ''
+topics:
+  - camera
+  - integration
+hunter: ATG-Simulator
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 1.0.2
+readme: 'main:README.md'
+createdAt: 1798555580000
