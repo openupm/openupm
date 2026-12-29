@@ -1,0 +1,23 @@
+name: you.almighty.vrm-checker
+aliases: []
+displayName: 'Almighty VRM & VRChat Avatar Checker'
+description: 'Local Unity Editor checker for VRChat PC/Quest performance rank, polygon/material counts, Humanoid rig, lip-sync visemes, blink BlendShapes, and texture VRAM. Includes English, Japanese, and Traditional Chinese UI.'
+repoUrl: 'https://github.com/founden-bot/almighty-vpm-vrm-tools'
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - ar-and-vr
+  - editor-enhancement
+  - profiling
+hunter: founden-bot
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: 'main:README.md'
+readme_zhCN: ''
+displayName_zhCN: ''
+description_zhCN: ''
+createdAt: 1798504207805
