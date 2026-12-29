@@ -1,0 +1,22 @@
+name: com.omnibuf.unity
+aliases: []
+displayName: OmniBuf for Unity
+description: >-
+  Zero-dependency, IL2CPP and AOT-safe OmniBuf v1 binary serialization runtime,
+  Roslyn source generator, Unity math codecs, and .obuf Editor importer.
+repoUrl: https://github.com/omnibuf/omnibuf-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: ''
+topics:
+  - data-management
+  - network
+  - utilities
+hunter: sudorandom
+gitTagPrefix: upm/v
+gitTagIgnore: ''
+minVersion: ''
+readme: upm:README.md
+createdAt: 1798507067821
