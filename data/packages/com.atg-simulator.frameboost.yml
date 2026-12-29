@@ -1,0 +1,8 @@
+name: com.atg-simulator.frameboost
+aliases: []
+displayName: FrameBoost
+description: >-
+  NVIDIA DLSS, AMD FSR, Frame Generation and Reflex for Unity 6 games, with an
+  in-game menu. Version 2.x is for URP and adds ray tracing and path tracing,
+  version 1.x is for the Built-in Render Pipeline. Windows x64, Direct3D 12.
+  NVIDIA
