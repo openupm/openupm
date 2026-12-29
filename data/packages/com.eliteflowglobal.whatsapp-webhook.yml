@@ -1,0 +1,20 @@
+name: com.eliteflowglobal.whatsapp-webhook
+aliases: []
+displayName: WhatsApp Webhook Helpers
+description: Small Unity helpers for classifying WhatsApp webhook events.
+repoUrl: https://github.com/eliteflowglobal/whatsapp-webhook-unity-december-2026
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - integration
+  - network
+  - utilities
+hunter: eliteflowglobal
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798552548407
