@@ -1,0 +1,18 @@
+name: com.coreinspector.tools
+aliases: []
+displayName: CoreInspector
+description: Inspector attributes, tables, nested collections and asset editing with Odin Serializer.
+repoUrl: https://github.com/PhongGT/CoreInspector
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: null
+topics:
+  - editor-enhancement
+hunter: PhongGT
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: main:Packages/com.coreinspector.tools/README.md
+createdAt: 1798526845799
