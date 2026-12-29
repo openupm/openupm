@@ -1,0 +1,21 @@
+name: dev.soundplumb.unity-bridge
+aliases: []
+displayName: SoundPlumb Runtime Coverage Bridge
+description: >-
+  Zero-dependency MIT playtest audio logger for soundplumb scan
+  --runtime-coverage.
+repoUrl: https://github.com/soundplumb/unity-bridge
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - audio
+  - utilities
+hunter: serisly
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798583280759
