@@ -1,0 +1,23 @@
+name: com.tahafeyzi.realistic-tree-generator
+aliases: []
+displayName: Realistic Tree Generator
+description: >-
+  Procedurally generate realistic 3D trees in Unity: species presets (oak, pine,
+  birch, dead tree), deterministic seeds, foliage leaf cards and bake-to-prefab.
+  Early access — testers welcome.
+repoUrl: https://github.com/taha-feyzi/Realistic-Tree-Generator
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - level-design
+  - procedural-generation
+  - utilities
+hunter: taha-feyzi
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798734867192
