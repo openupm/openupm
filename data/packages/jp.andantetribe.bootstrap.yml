@@ -1,0 +1,20 @@
+name: jp.andantetribe.bootstrap
+aliases: []
+displayName: Bootstrap
+description: >-
+  Starts Play Mode from the first enabled build scene or a project-specific
+  scene.
+repoUrl: https://github.com/AndanteTribe/Bootstrap
+trackingMode: githubRelease
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: ''
+topics:
+  - editor-enhancement
+hunter: kochounoyume
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798720535187
