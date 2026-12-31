@@ -1,0 +1,19 @@
+name: com.kantiai.kanti-tts
+aliases: []
+displayName: Kanti Tiny
+description: A small English voice that speaks offline, 254 KB.
+repoUrl: https://github.com/kantiai/kanti-tts-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: https://github.com/kantiai/kanti-tts-unity/raw/v1.0.1/icon.png
+imageFit: contain
+topics:
+  - audio
+hunter: sarebots
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.1'
+readme: 'main:README.md'
+createdAt: 1798708321172
