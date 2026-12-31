@@ -1,0 +1,21 @@
+name: io.crela.license
+aliases: []
+displayName: Crela License
+description: >-
+  Licence check for games and tools sold on the Crela marketplace. Verifies the
+  licence token handed over by the Crela launcher offline (Ed25519), no network
+  call, no dependencies.
+repoUrl: https://github.com/crela-io/sdk
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://crela.io/images/brand/crela-app-icon-512.png
+topics:
+  - utilities
+hunter: crela-io
+gitTagPrefix: packages/sdk-dotnet/
+gitTagIgnore: ''
+minVersion: ''
+readme: main:packages/sdk-dotnet/README.md
+createdAt: 1798707686770
