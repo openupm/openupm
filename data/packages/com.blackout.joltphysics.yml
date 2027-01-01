@@ -1,4 +1,4 @@
-﻿name: com.blackout.joltphysics
+name: com.blackout.joltphysics
 aliases: []
 displayName: Jolt Physics for Unity
 description: Jolt Physics 5.7 as MonoBehaviour components that work like Unity's built-in physics, with soft bodies, hair, vehicles, ragdolls, characters and double precision.
