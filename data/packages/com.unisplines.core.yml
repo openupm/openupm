@@ -1,0 +1,21 @@
+name: com.unisplines.core
+aliases: []
+displayName: UniSplines
+description: A spline package for Unity 6. It runs in Burst and makes no GC allocations after warm-up.
+repoUrl: https://github.com/CemErdogan/uni-splines
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: https://raw.githubusercontent.com/CemErdogan/uni-splines/main/docs/assets/hero.gif
+topics:
+  - animation
+  - level-design
+  - procedural-generation
+  - dots-and-ecs
+hunter: CemErdogan
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798847890000
