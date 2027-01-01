@@ -6,13 +6,13 @@ description: >-
   UXML + USS). Tokens, components, icons, mobile responsiveness, and a runtime
   helper — all themed dark, all keyboard-and-touch-ready, all editable from one
   stylesheet.
-repoUrl: https://github.com/sinanata/unity-ui-document-design-system
+repoUrl: https://github.com/sinanata/unity-ui-toolkit-design-system
 trackingMode: git
 parentRepoUrl: null
 licenseSpdxId: MIT
 licenseName: MIT License
 image: >-
-  https://raw.githubusercontent.com/sinanata/unity-ui-document-design-system/refs/heads/main/docs/screenshots/showcase.png
+  https://raw.githubusercontent.com/sinanata/unity-ui-toolkit-design-system/refs/heads/main/docs/screenshots/showcase.png
 topics:
   - ar-and-vr
   - gui
