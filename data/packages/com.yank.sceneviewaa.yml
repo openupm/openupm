@@ -1,0 +1,19 @@
+name: com.yank.sceneviewaa
+aliases: []
+displayName: Scene View AA
+description: Anti-aliasing for the Scene View. Choose FXAA, SMAA or MSAA on its toolbar. For the Built-in Render Pipeline and URP.
+repoUrl: https://github.com/Yan-K/Unity-SceneViewAA
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MIT
+licenseName: MIT License
+image: null
+topics:
+  - editor-enhancement
+  - camera
+hunter: Yan-K
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: '1.0.0'
+readme: main:README.md
+createdAt: 1798813838000
