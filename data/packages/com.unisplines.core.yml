@@ -1,6 +1,6 @@
 name: com.unisplines.core
 aliases: []
-displayName: UniSplines
+displayName: UniSplines - Spline Package
 description: A spline package for Unity 6. It runs in Burst and makes no GC allocations after warm-up.
 repoUrl: https://github.com/CemErdogan/uni-splines
 trackingMode: git
