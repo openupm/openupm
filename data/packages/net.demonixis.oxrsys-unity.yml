@@ -1,0 +1,21 @@
+name: net.demonixis.oxrsys-unity
+aliases: []
+displayName: OXRSys Unity
+description: >-
+  Unity Editor helpers for selecting the OXRSys OpenXR runtime and fixing macOS
+  Player OpenXR loader placement.
+repoUrl: https://github.com/demonixis/oxrsys
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: MPL-2.0
+licenseName: Mozilla Public License 2.0
+image: ''
+topics:
+  - ar-and-vr
+  - editor-enhancement
+hunter: from2001
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:scripts/unity/README.md
+createdAt: 1798876857219
