@@ -1,0 +1,19 @@
+name: com.herald.sdk
+aliases: []
+displayName: Herald SDK
+description: 'C# API for the Herald mobile SDK on iOS and Android: identity, events, push, content cards and in-app messages.'
+repoUrl: https://github.com/Runherald/herald-unity
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: null
+topics:
+  - mobile
+  - services
+hunter: ender1311
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: ''
+readme: main:README.md
+createdAt: 1798861129691
