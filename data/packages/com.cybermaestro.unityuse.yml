@@ -1,0 +1,23 @@
+name: com.cybermaestro.unityuse
+aliases: []
+displayName: UnityUse
+description: >-
+  Let AI agents drive the Unity Editor and Players — UCMD script executor,
+  CLI/MCP/DSH clients, hierarchy and component tooling, screenshots, test
+  runners, a script debugger, and a scratch write channel. The TypeScript
+  CLI also ships standalone on npm as "unityuse".
+repoUrl: https://github.com/Barbarbarbarian/UnityUse
+trackingMode: git
+parentRepoUrl: null
+licenseSpdxId: Apache-2.0
+licenseName: Apache License 2.0
+image: null
+topics:
+  - ai
+  - editor-extension
+hunter: Barbarbarbarian
+gitTagPrefix: ''
+gitTagIgnore: ''
+minVersion: 1.1.0
+readme: master:README.md
+createdAt: 1798535420921
